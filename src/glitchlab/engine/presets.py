@@ -392,6 +392,46 @@ ACID_PRESETS: list[dict] = [
 ]
 BUILTIN_PRESETS.extend(ACID_PRESETS)
 
+# Version 1.5: Line Art recipes.
+LINEART_PRESETS: list[dict] = [
+    {"name": "Ridge Portrait", "description": "Classic scan-line relief: white lines on black, lifted by the "
+                                              "picture, front lines hiding the ones behind.",
+     "stack": [_fx("scan_relief", 9701, spacing=0.011, height=0.07, detail=0.5, threshold=0.1, colour="white",
+                   brightness=1.1, fade=0.7, glow=0.2)]},
+    {"name": "Neon Ridgelines", "description": "Scan-line relief coloured by height with a synthwave glow.",
+     "stack": [_fx("scan_relief", 9702, spacing=0.014, height=0.09, detail=0.3, colour="height", gradient="synth",
+                   thick_by=0.6, brightness=1.4, glow=0.7)]},
+    {"name": "Broken Signal", "description": "Relief scan lines with dropped and torn lines, gaps and a red/cyan "
+                                             "split, like a failing analogue feed.",
+     "stack": [_fx("scan_relief", 9703, spacing=0.01, height=0.06, tear=0.35, jitter=0.4, drop_lines=0.25,
+                   breaks=0.3, rgb_split=0.006, thick_by=0.5, glow=0.3)]},
+    {"name": "Wireframe Terrain", "description": "The picture as a glowing wireframe landscape.",
+     "stack": [_fx("scan_relief", 9704, direction="grid", spacing=0.02, height=0.08, smooth=0.008, detail=0.1,
+                   colour="height", gradient="ice", glow=0.5)]},
+    {"name": "Topo Map", "description": "Contour lines with heavier index lines over terraced map colours on paper.",
+     "stack": [_fx("topo_contours", 9705, levels=20, smooth=0.01, colour="custom", line_colour="#4a3a26",
+                   brightness=1.0, fade=0.0, glow=0.0, background="colour", bg_colour="#f4efe2", terraces=0.7,
+                   gradient="map")]},
+    {"name": "Banknote Portrait", "description": "Fine green engraving that swells in the shadows, with cross-"
+                                                 "hatching in the darkest areas, on banknote paper.",
+     "stack": [_fx("engraving", 9706, spacing=0.0055, angle=8.0, bend=0.015, hatch=0.3, colour="custom",
+                   line_colour="#1f3d2b", bg_colour="#ece6cf")]},
+    {"name": "Halftone Rings", "description": "Concentric rings of dots that grow with the brightness.",
+     "stack": [_fx("ripple_rings", 9707, spacing=0.011, push=0.05, stroke="dotted", dash=0.009, thick_by=1.0,
+                   thickness=0.002, fade=0.3, glow=0.2)]},
+    {"name": "Sonar Spiral", "description": "A spiral sweep pushed around by the picture, with broken lines.",
+     "stack": [_fx("ripple_rings", 9708, spacing=0.014, push=0.09, arms=1, breaks=0.25, colour="height",
+                   gradient="acid", glow=0.5)]},
+    {"name": "Ink Flow", "description": "Evenly spaced black ink strokes following the shapes, on white paper.",
+     "stack": [_fx("flow_lines", 9709, spacing=0.008, length=0.5, smooth=0.015, turbulence=0.1, thickness=0.0022,
+                   thick_by=-0.8, colour="custom", line_colour="#141414", brightness=1.0, fade=0.0, glow=0.0,
+                   background="colour", bg_colour="#f7f5ef")]},
+    {"name": "Dashed Current", "description": "Dashed streamlines swirling through the picture in its own colours.",
+     "stack": [_fx("flow_lines", 9710, follow="swirl", spacing=0.009, length=0.6, stroke="dashed", dash=0.014,
+                   thick_by=0.6, glow=0.4)]},
+]
+BUILTIN_PRESETS.extend(LINEART_PRESETS)
+
 # Version 1.3: presets built on the optional local-AI effects ("ai": True).  They
 # need the AI engine and model weights; generative ones wait for "Generate".
 AI_PRESETS: list[dict] = [
