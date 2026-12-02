@@ -223,6 +223,47 @@ Acid**, **Mercury Skin**, **Toxic Ink**, **Slow Dissolve**, **Oil Spill**.
    of replacement. Fonts are referenced, not embedded — check a font's licence
    before distributing it.
 
+## 4g. Line Art (new in 1.5)
+
+The picture is redrawn from lines. Five effects share one set of controls:
+
+* **Scanline Relief** — the analogue scan-line synthesizer look: stacked lines
+  on black, each lifted by the brightness underneath, so faces rise out of the
+  lines like a relief. *Hide lines behind* makes front lines cover the lines
+  behind them (a 3D ridge plot). Horizontal, vertical or a wireframe grid;
+  *Line tearing* and *Signal jitter* add analogue faults.
+* **Topographic Contours** — contour lines of brightness, like a map; every Nth
+  line is a heavier index line, *Level offset* slides the lines along the slope
+  and *Terrace fill* paints the bands between them with gradient colours.
+* **Engraving** — banknote-style parallel lines (straight, wavy or concentric)
+  that swell in the shadows and bend with the forms; *Cross-hatch below* adds
+  crossing lines in the darkest areas. Defaults to ink on banknote paper.
+* **Radial Rings** — ripple rings around a centre, pushed outward by bright
+  areas. *Extra centres* (Pick on image) add more ring centres that interfere;
+  *Wobble* makes the rings wavy; *Spiral arms* turns them into a spiral.
+* **Flow Lines** — evenly spaced streamlines that follow the edges of the
+  picture (or cross them, or swirl), like a pen drawing of a flow field.
+
+Height (lift, contours, push, bend) comes from **brightness** by default; you
+can switch to inverted brightness, edges or the optional AI depth. Shared
+controls:
+
+* *Line thickness* and **Brightness → thickness** — positive values draw thicker
+  lines where the picture is bright, negative values where it is dark (this is
+  what makes Engraving work). *Stroke*: solid, **dashes** or **dots** (dots grow
+  with the thickness, giving a halftone look).
+* Glitch: **Dropped lines** (whole lines go missing), **Broken lines** (gaps
+  torn into the lines) and **RGB split** (red and cyan copies pushed apart).
+* Colour: **photo colours** (default), white, a height gradient or a custom
+  colour; line brightness, *Fade with tone*, glow, and a black, dimmed-photo,
+  coloured or transparent background (transparent needs *Affect alpha*).
+
+All sizes are fractions of the image height and the lines are traced on a
+fixed grid, so the preview shows the same lines as the export. Presets:
+**Ridge Portrait**, **Neon Ridgelines**, **Broken Signal**, **Wireframe
+Terrain**, **Topo Map**, **Banknote Portrait**, **Halftone Rings**, **Sonar
+Spiral**, **Ink Flow**, **Dashed Current** (examples: `docs/line_art.jpg`).
+
 ## 4d. Local AI effects (new in 1.3, category "AI Experimental")
 
 Eight experimental effects use small neural networks that run **on this
@@ -342,7 +383,9 @@ Plastic, Tangerine Jelly, Moody Corporate Futurism, Hackers, Mainframe ASCII
 and Hex Dump Portrait, and (new in 1.3, need the local AI models) Faultline
 Portrait, Shattered Silhouette, Depth Riot, Accordion Street, Contagion Bloom,
 Dissimilar Invasion, Perception Static, Latent Rot, Copper Scars, Chrome
-Scanline Wounds, Ceramic vs Metal and Fading Memory, plus a few simple ones. *Save stack as preset…* stores
+Scanline Wounds, Ceramic vs Metal and Fading Memory, (new in 1.4) the Acid Flow presets, and (new in 1.5)
+Ridge Portrait, Neon Ridgelines, Broken Signal, Wireframe Terrain, Topo Map, Banknote Portrait, Halftone
+Rings, Sonar Spiral, Ink Flow and Dashed Current, plus a few simple ones. *Save stack as preset…* stores
 your own (marked ★).
 
 ## 8. Projects

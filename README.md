@@ -10,7 +10,7 @@ Everything runs locally and offline. No accounts, no cloud.
 [portable zip](https://github.com/Khartuts/glitch-lab/releases/latest/download/GlitchLab-win64.zip) ·
 [all releases](https://github.com/Khartuts/glitch-lab/releases)
 
-* 46 effects, including genuine data bending: HEX/byte corruption of BMP/PPM/JPEG files;
+* 51 effects, including genuine data bending: HEX/byte corruption of BMP/PPM/JPEG files;
   **Text & File Injection** (inject typed text or the bytes of any file - txt, wav, mp3 … - into
   BMP pixels, the BMP colour table, PPM, JPEG scan data or JPEG quantisation tables);
   **Sonify** (pixels → raw A-law audio → FFmpeg filters → pixels); **Audio File Bending**
@@ -21,6 +21,9 @@ Everything runs locally and offline. No accounts, no cloud.
   Dark Deco, Luminous Gradient, Y2K Clear Plastic, Corporate Futurism and Hacker Terminal
   (ASCII / code rain / hex dump), with 14 matching presets.
 * Acid Flow: the image liquefies (contour flow, corrosive melt, vortex pools, Liquid Acid), with five presets.
+* Line Art: Scanline Relief (scan-line relief, Rutt-Etra style), Topographic Contours, Engraving,
+  Radial Rings and Flow Lines, with thickness by brightness, dashes/dots, dropped and broken lines,
+  RGB split and ten presets.
 * Lyrics / glitch typography: editable text layers with eight styles (Thrashed, Industrial, Acid,
   Rust, Xerox, Cut-and-Paste, Transmission Failure, Ghost Carbon) — see docs/typography_styles.png.
 * Optional local AI (downloaded on request, runs offline): Semantic Faultlines (SAM 2), Depth Mutiny

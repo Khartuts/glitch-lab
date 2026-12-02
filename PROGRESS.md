@@ -24,6 +24,19 @@ Dev venv: `.venv` (Python 3.13, `requirements-dev.txt`, package installed with `
   https://github.com/Khartuts/glitch-lab/releases/latest/download/GlitchLab-win64.zip
 * Build results/log: `build-status` branch.
 
+## Version 1.5.0 (Line Art)
+
+* effects/lineart.py, category "Line Art": Scanline Relief (scan_relief), Topographic Contours (topo_contours),
+  Engraving (engraving), Radial Rings (ripple_rings), Flow Lines (flow_lines). Shared strokes (thickness by
+  brightness, dashes, dots), glitches (dropped / broken lines, RGB split), colours and backgrounds.
+* Contours / rings / engraving: iso-lines of a scalar field from one even/odd band trace, Newton-snapped to the
+  exact level, on a fixed 1280 px analysis grid. Flow lines: RK2 streamlines in a structure-tensor orientation
+  field (512 px grid), Jobard-Lefer style spacing with occupancy rasters, seeds in a seeded random order.
+* OpenCV's anti-aliased lines only come in ~1.4 / 3.4 / 5.4 px widths and circles are inflated: widths, cap
+  lengths and dot areas are measured once per process and blended, so line weight, dash length and dot size are
+  the same in the preview and the export. Wide blurs run on reduced copies.
+* 10 presets (seeds 9701-9710), tests/test_line_art.py (79 tests), docs/line_art.jpg, USER_GUIDE 4g.
+
 ## Version 1.4.0 (Acid Flow + typography)
 
 * engine/flow.py (artistic flow advection), effects/acid.py (Acid Flow) + 5 presets (seeds 9201-9601).

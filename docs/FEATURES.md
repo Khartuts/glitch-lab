@@ -1,4 +1,4 @@
-# Feature checklist — Glitch Lab 1.4.0
+# Feature checklist — Glitch Lab 1.5.0
 
 Legend
 
@@ -121,6 +121,20 @@ on a Windows 10/11 desktop has not been tested.
 | Y2K Clear Plastic (7 tints + custom; refraction, frost, gloss, rim, caustics, bubbles) | ✅ 👁 | |
 | Corporate Futurism (grade, accent, grid floor, haze, HUD brackets, glass panels, scan lines) | ✅ 👁 | |
 | Hacker Terminal (ASCII / code rain / hex dump; 5 character sets; phosphor colours or original) | ✅ 👁 | glyphs from Pillow's built-in font, identical on every platform |
+
+### Added in 1.5 (category "Line Art")
+
+| Feature | Status | Notes |
+|---|---|---|
+| Scanline Relief: stacked lines lifted by brightness / inverted / edges / AI depth, hidden-line removal, horizontal / vertical / wireframe grid, tearing, jitter | ✅ 👁 | `tests/test_line_art.py` |
+| Topographic Contours: sub-pixel iso-lines from one band trace, index lines, level offset, terrace fill | ✅ 👁 | |
+| Engraving: straight / wavy / concentric lines, bend with forms, thickness by darkness, cross-hatching | ✅ 👁 | |
+| Radial Rings: push by picture, extra centres (pick on image), wobble, spiral arms | ✅ 👁 | |
+| Flow Lines: evenly spaced streamlines along / across edges or swirling, turbulence, tapered ends | ✅ 👁 | |
+| Shared strokes: thickness by brightness, dashes, dots (calibrated widths and dot sizes) | ✅ | |
+| Shared glitches: dropped lines, broken lines, RGB split; photo / white / gradient / custom colours, glow, transparent background | ✅ | |
+| Preview matches export (fixed tracing grid, resolution-independent seeds and dash lengths) | ✅ | |
+| Ten Line Art presets | ✅ 👁 | |
 
 ### Added in 1.4
 

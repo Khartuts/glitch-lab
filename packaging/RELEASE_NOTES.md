@@ -11,6 +11,19 @@ No Python or other software is needed. FFmpeg (used by Sonify and for decoding M
 **First start:** the program is not code-signed, so Windows SmartScreen may show
 "Windows protected your PC". Click **More info → Run anyway**.
 
+## What's new in 1.5 — Line Art
+
+* New category **Line Art**: the picture is redrawn from lines.
+  **Scanline Relief** (stacked scan lines lifted by the picture, with hidden lines, like an analogue video
+  synthesizer), **Topographic Contours** (map contour lines with index lines and terrace colours),
+  **Engraving** (banknote-style lines that swell in the shadows, with cross-hatching),
+  **Radial Rings** (ripples pushed around by the picture; several centres, wobble, spirals) and
+  **Flow Lines** (evenly spaced streamlines following the shapes).
+* Shared options: thickness by brightness, dashes or dots, dropped lines, broken lines, RGB split, photo
+  colours / white / gradients / custom colour, glow, black / photo / colour / transparent background.
+* Ten presets: Ridge Portrait, Neon Ridgelines, Broken Signal, Wireframe Terrain, Topo Map, Banknote Portrait,
+  Halftone Rings, Sonar Spiral, Ink Flow, Dashed Current.
+
 ## What's new in 1.4 — Acid Flow and lyrics typography
 
 * **Acid Flow**: the photo liquefies into psychedelic flowing material — Contour Flow, Corrosive Melt,
