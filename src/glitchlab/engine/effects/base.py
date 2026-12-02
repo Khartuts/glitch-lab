@@ -43,6 +43,7 @@ CATEGORIES = (
     "Colour & Bits",
     "Frequency & Feedback",
     "Simulation",
+    "Line Art",
     "AI Experimental",
 )
 
