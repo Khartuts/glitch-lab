@@ -36,6 +36,8 @@ Dev venv: `.venv` (Python 3.13, `requirements-dev.txt`, package installed with `
   lengths and dot areas are measured once per process and blended, so line weight, dash length and dot size are
   the same in the preview and the export. Wide blurs run on reduced copies.
 * 10 presets (seeds 9701-9710), tests/test_line_art.py (79 tests), docs/line_art.jpg, USER_GUIDE 4g.
+* Linux: 865 passed. Windows run 46925701951: 862 passed / 5 skipped, packaged self-test (same hashes as Linux)
+  and AI self-test PASSED, release v1.5.0 published (installer 112 MB, zip 173 MB).
 
 ## Version 1.4.0 (Acid Flow + typography)
 

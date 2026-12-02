@@ -124,6 +124,10 @@ on a Windows 10/11 desktop has not been tested.
 
 ### Added in 1.5 (category "Line Art")
 
+Verified on the Windows build machine ([run 46925701951](https://github.com/Khartuts/glitch-lab/actions/runs/46925701951)):
+862 tests passed (5 Linux/AI-only skipped); the packaged self-test passed all five Line Art effects with the same
+result hashes as on Linux, and the packaged AI self-test passed.
+
 | Feature | Status | Notes |
 |---|---|---|
 | Scanline Relief: stacked lines lifted by brightness / inverted / edges / AI depth, hidden-line removal, horizontal / vertical / wireframe grid, tearing, jitter | ✅ 👁 | `tests/test_line_art.py` |
