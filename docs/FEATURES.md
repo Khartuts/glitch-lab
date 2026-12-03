@@ -143,6 +143,9 @@ result hashes as on Linux, and the packaged AI self-test passed.
 | 1.5.1: presets Photo Ridges, Acid Wireframe, Synth Tear, Vertical Static, Ice Overlay; AI depth presets Depth Ridges, Ghost Relief | ✅ 👁 | AI ones tested with the real depth model |
 | 1.5.1: wireframe grid columns drawn in their own narrow window (12 MP: 40 s → 4 s, identical pixels) | ✅ | |
 
+1.5.1 verified on the Windows build machine ([run 47062078829](https://github.com/Khartuts/glitch-lab/actions/runs/47062078829)):
+872 tests passed (5 Linux/AI-only skipped); packaged self-test passed with the same hashes as on Linux.
+
 ### Added in 1.4
 
 Verified on the Windows build machine ([run 45124476674](https://github.com/Khartuts/glitch-lab/actions/runs/45124476674)):

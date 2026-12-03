@@ -35,6 +35,8 @@ Dev venv: `.venv` (Python 3.13, `requirements-dev.txt`, package installed with `
 * Presets Photo Ridges, Acid Wireframe, Synth Tear, Vertical Static, Ice Overlay (9711-9715) and AI depth presets
   Depth Ridges, Ghost Relief (9716-9717, "ai": True, "models": ["depth"]; selftest skips them without the model).
 * _stroke works in the line's own window (columns: a narrow band): wireframe grid 12 MP 40 s -> 3.7 s, same pixels.
+* Linux: 875 passed (version test re-run after the bump). Windows run 47062078829: 872 passed / 5 skipped, packaged
+  self-test PASSED with the same hashes as Linux, AI self-test passed, release v1.5.1 published.
 
 ## Version 1.5.0 (Line Art)
 
