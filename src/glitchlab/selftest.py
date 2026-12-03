@@ -91,8 +91,8 @@ def run_selftest(services=None) -> tuple[bool, str]:
     from .engine.presets import is_ai_preset  # noqa: PLC0415
 
     for p in BUILTIN_PRESETS:
-        if is_ai_preset(p) and (not ai_ready or any(ai_models.missing(REGISTRY[fx["effect"]].ai_models)
-                                                    for fx in p["stack"])):
+        if is_ai_preset(p) and (not ai_ready or ai_models.missing(p.get("models", ()))
+                                or any(ai_models.missing(REGISTRY[fx["effect"]].ai_models) for fx in p["stack"])):
             lines.append(f"AI    preset {p['name']}: optional local AI preset; engine or model weights not installed")
             continue
         if all(fx["effect"] in REGISTRY for fx in p["stack"]):

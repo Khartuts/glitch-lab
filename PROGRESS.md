@@ -24,6 +24,18 @@ Dev venv: `.venv` (Python 3.13, `requirements-dev.txt`, package installed with `
   https://github.com/Khartuts/glitch-lab/releases/latest/download/GlitchLab-win64.zip
 * Build results/log: `build-status` branch.
 
+## Version 1.5.1 (spiky Scanline Relief)
+
+* The user preferred the first Scanline Relief sample sheet (commit 839e781): its lines were ~1.4x bolder (OpenCV's
+  1.4 px AA line at 512 px) and its jagged detail came straight from single pixels, which 1.5.0 had band-limited.
+* Defaults now thickness 0.0022 and new param grain ("Spike size", 0.002 of the height): the detail is taken on a grid
+  of 1/grain rows (INTER_AREA from the render size, finest band lifted by TOP_BOOST 0.7 to make up for averaging),
+  and every line gets a corner at every grid cell (_Relief.row: pixel centres united with cell centres, nearest grid
+  row), so spike widths and tips are identical in preview and export. The traced effects keep height_field().
+* Presets Photo Ridges, Acid Wireframe, Synth Tear, Vertical Static, Ice Overlay (9711-9715) and AI depth presets
+  Depth Ridges, Ghost Relief (9716-9717, "ai": True, "models": ["depth"]; selftest skips them without the model).
+* _stroke works in the line's own window (columns: a narrow band): wireframe grid 12 MP 40 s -> 3.7 s, same pixels.
+
 ## Version 1.5.0 (Line Art)
 
 * effects/lineart.py, category "Line Art": Scanline Relief (scan_relief), Topographic Contours (topo_contours),

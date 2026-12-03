@@ -35,6 +35,7 @@ ANALYSIS = 1280        # long side of the grid the traced effects work on
 FLOW_RES = 512         # long side of the flow-direction field
 SHIFT = 3              # fixed-point bits for sub-pixel drawing
 MUL = float(1 << SHIFT)
+TOP_BOOST = 0.7         # Scanline Relief: extra weight of the cell-sized detail band
 
 GRADIENTS = {
     "ice": ("Ice", ["#1b2a4a", "#3d7cc9", "#9fd8ff", "#ffffff"]),
@@ -138,8 +139,8 @@ def _thick_mult(lum: np.ndarray, k: float) -> np.ndarray:
     return (1.0 + abs(k) * (m - 1.0)).astype(np.float32)
 
 
-def height_field(img: np.ndarray, p: dict, ctx) -> np.ndarray:
-    """0..1 relief height at the resolution of ``img``."""
+def _height_base(img: np.ndarray, p: dict, ctx) -> np.ndarray:
+    """0..1 raw height source at the resolution of ``img`` (before smoothing and threshold)."""
     h, w = img.shape[:2]
     L = float(max(h, w))
     lum = luminance(img).astype(np.float32)
@@ -148,21 +149,81 @@ def height_field(img: np.ndarray, p: dict, ctx) -> np.ndarray:
         from ...ai import analysis  # noqa: PLC0415 - optional, cached inference
 
         d = analysis.robust_normalise(analysis.depth(ctx, img))
-        base = cv2.resize(d, (w, h), interpolation=cv2.INTER_LINEAR)
-    elif src == "edges":
+        return cv2.resize(d, (w, h), interpolation=cv2.INTER_LINEAR).astype(np.float32)
+    if src == "edges":
         g = cv2.GaussianBlur(lum, (0, 0), max(0.6, 0.002 * L))
         gy, gx = np.gradient(g)
         m = np.sqrt(gx * gx + gy * gy)
-        base = np.clip(m / (np.percentile(m, 99) + 1e-6), 0, 1)
-    else:
-        base = 1.0 - lum if src == "inverse" else lum
+        return np.clip(m / (np.percentile(m, 99) + 1e-6), 0, 1).astype(np.float32)
+    return (1.0 - lum if src == "inverse" else lum).astype(np.float32)
+
+
+def height_field(img: np.ndarray, p: dict, ctx) -> np.ndarray:
+    """0..1 relief height at the resolution of ``img`` (the traced effects, which work on a fixed grid)."""
+    L = float(max(img.shape[:2]))
+    base = _height_base(img, p, ctx)
     smooth = _blur(base, p["smooth"] * L)
-    if p.get("detail", 0.0) > 0:  # jagged high-frequency detail (eyes, hair) on top of the smooth relief
-        # band-limited (relative to the image size) so the preview and the export are equally jagged
+    if p.get("detail", 0.0) > 0:  # jagged detail (eyes, hair), band-limited relative to the image size
         fine = cv2.GaussianBlur(base, (0, 0), max(0.5, 0.0011 * L)) - cv2.GaussianBlur(base, (0, 0), max(0.6, 0.004 * L))
         smooth = smooth + fine * p["detail"] * 2.0
     thr = p.get("threshold", 0.0)
     return np.clip((smooth - thr) / max(1e-3, 1.0 - thr), 0, 1).astype(np.float32)
+
+
+class _Relief:
+    """Scanline Relief height along the lines.
+
+    The smooth part ``S`` lives at render resolution.  The jagged detail ``F`` lives on a grid with one cell per
+    ``grain`` of the image height, every cell sharp, like a photo of that size drawn pixel by pixel; the lines get a
+    corner exactly at every cell, so the spikes keep their width and their tips in the preview and the export.
+    """
+
+    def __init__(self, S: np.ndarray, F: np.ndarray | None, thr: float):
+        self.S, self.F, self.thr = S, F, thr
+
+    @classmethod
+    def build(cls, img: np.ndarray, p: dict, ctx) -> "_Relief":
+        h, w = img.shape[:2]
+        L = float(max(h, w))
+        base = _height_base(img, p, ctx)
+        S = _blur(base, p["smooth"] * L).astype(np.float32)
+        F = None
+        if p["detail"] > 0:
+            gh = max(8, int(round(1.0 / p["grain"])))
+            if gh >= h:  # an image smaller than the grid: every pixel is a cell
+                g = base
+            else:
+                g = cv2.resize(base, (max(8, int(round(w * gh / float(h)))), gh), interpolation=cv2.INTER_AREA)
+            # the finest band is lifted: cells averaged from a bigger picture are calmer than single pixels
+            F = (g - cv2.GaussianBlur(g, (0, 0), max(0.6, 0.004 * max(g.shape)))
+                 + TOP_BOOST * (g - cv2.GaussianBlur(g, (0, 0), 0.7))) * (p["detail"] * 2.0)
+        return cls(S, F.astype(np.float32) if F is not None else None, p["threshold"])
+
+    def T(self) -> "_Relief":
+        return _Relief(np.ascontiguousarray(self.S.T), None if self.F is None else np.ascontiguousarray(self.F.T),
+                       self.thr)
+
+    def row(self, y: int, shift: float = 0.0):
+        """Points along render row ``y``: positions ``X`` (pixel centres plus a corner at every detail cell, the
+        cells moved by ``shift`` pixels for line tearing), source positions ``u`` and heights."""
+        h, w = self.S.shape
+        xs = np.arange(w, dtype=np.float64)
+        X = xs
+        if self.F is not None and self.F.shape[1] < w:
+            gw = self.F.shape[1]
+            gx = (np.arange(gw) + 0.5) * (w / gw) - 0.5          # cell centres in pixel coordinates
+            cx = gx + shift
+            cx = cx[(cx > 0) & (cx < w - 1) & (np.abs(cx - np.rint(cx)) > 0.05)]
+            X = np.union1d(xs, cx)
+        u = np.clip(X - shift, 0.0, w - 1.0)
+        v = np.interp(u, xs, self.S[y])
+        if self.F is not None:
+            gh, gw = self.F.shape
+            r = int(np.clip(np.floor((y + 0.5) * gh / h), 0, gh - 1))
+            gx = (np.arange(gw) + 0.5) * (w / gw) - 0.5
+            v = v + np.interp(u, gx, self.F[r])
+        hv = np.clip((v - self.thr) / max(1e-3, 1.0 - self.thr), 0, 1).astype(np.float32)
+        return X.astype(np.float32), u, hv
 
 
 # ------------------------------------------------------------------ shared parameters
@@ -745,12 +806,16 @@ class ScanlineRelief(Effect):
         fparam("height", "Relief height", 0.06, 0.0, 0.4, decimals=3, group="Lines",
                tooltip="How far bright areas lift their line (fraction of the image height)."),
         fparam("smooth", "Smoothing", 0.004, 0.0, 0.05, decimals=4, group="Lines"),
-        fparam("detail", "Jagged detail", 0.45, 0.0, 2.0, group="Lines"),
+        fparam("detail", "Jagged detail", 0.45, 0.0, 2.0, group="Lines",
+               tooltip="Spikes that fur, hair and eyes put into the lines."),
+        fparam("grain", "Spike size", 0.002, 0.0005, 0.01, decimals=4, group="Lines",
+               tooltip="Width of the jagged spikes (fraction of the image height). Small values give fine, hairy "
+                       "lines; large values coarse, blocky ridges."),
         fparam("threshold", "Flat below", 0.08, 0.0, 0.9, group="Lines",
                tooltip="Areas darker than this stay flat."),
         bparam("occlusion", "Hide lines behind", True, group="Lines",
                tooltip="Front lines hide the lines behind them, like a 3D ridge plot."),
-        *_stroke_params(),
+        *_stroke_params(thickness=0.0022),
         fparam("tear", "Line tearing", 0.0, 0.0, 1.0, group="Glitch"),
         fparam("jitter", "Signal jitter", 0.0, 0.0, 1.0, group="Glitch"),
         *_glitch_params(),
@@ -759,7 +824,7 @@ class ScanlineRelief(Effect):
 
     def process(self, img, p, ctx):
         h, w = img.shape[:2]
-        H = height_field(img, p, ctx)
+        R = _Relief.build(img, p, ctx)
         src = img[..., :3].astype(np.float32)
         lum = luminance(img).astype(np.float32)
         P = np.zeros_like(src)                 # premultiplied line colour
@@ -768,20 +833,21 @@ class ScanlineRelief(Effect):
         style = _Style(p, ctx.sub_rng(2), h)
         d = p["direction"]
         if d in ("horizontal", "grid"):
-            _draw_family(P, A, H, src, lum, p, rng, style, h, w, occlusion=p["occlusion"] and d == "horizontal",
+            _draw_family(P, A, R, src, lum, p, rng, style, h, w, occlusion=p["occlusion"] and d == "horizontal",
                          cols=False)
         if d == "vertical":  # lines run top-to-bottom and are pushed sideways
             Pt, At = np.ascontiguousarray(P.transpose(1, 0, 2)), np.ascontiguousarray(A.T)
-            _draw_family(Pt, At, np.ascontiguousarray(H.T), np.ascontiguousarray(src.transpose(1, 0, 2)),
+            _draw_family(Pt, At, R.T(), np.ascontiguousarray(src.transpose(1, 0, 2)),
                          np.ascontiguousarray(lum.T), p, rng, style, w, h, occlusion=p["occlusion"], cols=False,
                          unit=h)
             P, A = np.ascontiguousarray(Pt.transpose(1, 0, 2)), np.ascontiguousarray(At.T)
         if d == "grid":
-            _draw_family(P, A, H, src, lum, p, rng, style, h, w, occlusion=False, cols=True)
+            _draw_family(P, A, R, src, lum, p, rng, style, h, w, occlusion=False, cols=True)
         return _compose(img, P, A, p, ctx, p["spacing"] * h * 0.6)
 
 
-def _draw_family(P, A, H, src, lum, p, rng, style, h, w, *, occlusion: bool, cols: bool, unit=None) -> None:
+def _draw_family(P, A, R: _Relief, src, lum, p, rng, style, h, w, *, occlusion: bool, cols: bool,
+                 unit=None) -> None:
     """Draw one family of displaced lines into P/A (in place).  ``unit`` is the image height in pixels."""
     unit = float(unit or h)
     spacing = max(2.0, p["spacing"] * unit)
@@ -789,6 +855,7 @@ def _draw_family(P, A, H, src, lum, p, rng, style, h, w, *, occlusion: bool, col
     n = int(math.floor((w if cols else h) / spacing))
     fade = p["fade"]
     light = _light(p)
+    RT = R.T() if cols else R
     # seeded glitches (resolution independent: one draw per line, noise along a fixed lattice)
     tears = rng.normal(0, 1, n) * (rng.random(n) < 0.25 + 0.5 * p["tear"]) * p["tear"] * 0.05
     jit_lat = rng.normal(0, 1, (n, 97)).astype(np.float32)
@@ -797,22 +864,22 @@ def _draw_family(P, A, H, src, lum, p, rng, style, h, w, *, occlusion: bool, col
         lid = i + (50000 if cols else 0)
         if cols:  # wireframe columns: x fixed, points move up by the height
             x0 = int(min(w - 1, c0))
-            hv, src_l, lum_l = H[:, x0], src[:, x0], lum[:, x0]
-            yy = np.arange(h, dtype=np.float32) - hv * amp
-            pts = np.stack([np.full(h, c0, np.float32), yy], -1)
-            base_y = None
+            Y, u, hv = RT.row(x0)
+            k = np.clip(np.rint(u).astype(np.int64), 0, h - 1)
+            src_l, lum_l = src[k, x0], lum[k, x0]
+            pts = np.stack([np.full(len(Y), c0, np.float32), Y - hv * amp], -1)
+            pos, base_y = Y, None
         else:
             y0 = int(min(h - 1, c0))
-            hv, src_l, lum_l = H[y0], src[y0], lum[y0]
-            if p["tear"] > 0:
-                xs_s = np.clip(np.arange(w) - tears[i] * w, 0, w - 1).astype(np.int32)
-                hv, src_l, lum_l = hv[xs_s], src_l[xs_s], lum_l[xs_s]
+            X, u, hv = R.row(y0, float(tears[i] * w) if p["tear"] > 0 else 0.0)
+            k = np.clip(np.rint(u).astype(np.int64), 0, w - 1)
+            src_l, lum_l = src[y0, k], lum[y0, k]
             yy = c0 - hv * amp
             if p["jitter"] > 0:
                 j = cv2.resize(jit_lat[i:i + 1], (w, 1), interpolation=cv2.INTER_CUBIC)[0]
-                yy = yy + j * p["jitter"] * spacing * 0.35
-            pts = np.stack([np.arange(w, dtype=np.float32), yy], -1)
-            base_y = c0 if occlusion else None
+                yy = yy + np.interp(X, np.arange(w, dtype=np.float32), j) * (p["jitter"] * spacing * 0.35)
+            pts = np.stack([X, yy], -1).astype(np.float32)
+            pos, base_y = X, (c0 if occlusion else None)
         dropped = style.dropped(lid)
         if dropped and base_y is None:
             continue
@@ -826,52 +893,58 @@ def _draw_family(P, A, H, src, lum, p, rng, style, h, w, *, occlusion: bool, col
             pieces, dots = [], style.dots(pts, tp, s, lid)
         else:
             pieces, dots = _pieces(pts, tp, s, style.intervals(s, lid)), None
-        _stroke(P, A, pts, colour, alpha.astype(np.float32), tp, pieces, dots, base_y, w, h)
+        _stroke(P, A, pts, pos, cols, colour, alpha.astype(np.float32), tp, pieces, dots, base_y, w, h)
 
 
-def _stroke(P, A, pts, colour, alpha, tp, pieces, dots, base_y, w, h) -> None:
-    """Draw an anti-aliased line with per-point colour, width and gaps; optionally hide what lies under it."""
+def _stroke(P, A, pts, pos, cols, colour, alpha, tp, pieces, dots, base_y, w, h) -> None:
+    """Draw an anti-aliased line with per-point colour, width and gaps; optionally hide what lies under it.
+
+    ``pos`` is each point's position along the line's own axis (x for rows, the source row for columns).  The work
+    is done in the line's own window: a strip of rows, or for columns a narrow band of columns."""
     t_max = float(max(tp.max() * 2.2, 1.0)) if len(tp) else 1.0
     y_lo = int(max(0, math.floor(np.nanmin(pts[:, 1]) - t_max) - 2))
     y_hi = int(min(h, math.ceil(max(np.nanmax(pts[:, 1]), base_y or 0) + t_max) + 3))
-    if y_hi <= y_lo:
+    x_lo, x_hi = 0, w
+    if cols:
+        x_lo = int(max(0, math.floor(np.nanmin(pts[:, 0]) - t_max) - 2))
+        x_hi = int(min(w, math.ceil(np.nanmax(pts[:, 0]) + t_max) + 3))
+    if y_hi <= y_lo or x_hi <= x_lo:
         return
-    sh = y_hi - y_lo
-    local = pts.copy()
-    local[:, 1] -= y_lo
-    ip = np.rint(local * MUL).astype(np.int32)
+    sh, sw = y_hi - y_lo, x_hi - x_lo
+    off = np.float32([x_lo, y_lo])
     if base_y is not None:  # hidden lines: the area between this line and its baseline covers older lines
-        fill = np.zeros((sh, w), np.uint8)
-        poly = np.concatenate([ip, np.int32([[int((w - 1) * MUL), int((base_y - y_lo) * MUL)],
-                                             [0, int((base_y - y_lo) * MUL)]])])
+        ip = np.rint((pts - off) * MUL).astype(np.int32)
+        fill = np.zeros((sh, sw), np.uint8)
+        poly = np.concatenate([ip, np.int32([[int((w - 1 - x_lo) * MUL), int((base_y - y_lo) * MUL)],
+                                             [int(-x_lo * MUL), int((base_y - y_lo) * MUL)]])])
         cv2.fillPoly(fill, [poly.reshape(-1, 1, 2)], 255, lineType=cv2.LINE_AA, shift=SHIFT)
         f = fill.astype(np.float32) / 255.0
-        P[y_lo:y_hi] *= (1.0 - f)[..., None]
-        A[y_lo:y_hi] *= (1.0 - f)
-    m = np.zeros((sh, w), np.uint8)
-    off = np.float32([0, y_lo])
+        P[y_lo:y_hi, x_lo:x_hi] *= (1.0 - f)[..., None]
+        A[y_lo:y_hi, x_lo:x_hi] *= (1.0 - f)
+    m = np.zeros((sh, sw), np.uint8)
     lines = [(st, t, np.rint((Q - off) * MUL).astype(np.int32)) for key, Q in pieces for st, t in _draws(key)]
     dl = []
     if dots is not None:
         for (x, y), dd in zip(*dots):
             for st, r in _dot(float(dd)):
-                dl.append((st, int(round(x * MUL)), int(round((y - y_lo) * MUL)), r))
+                dl.append((st, int(round((x - x_lo) * MUL)), int(round((y - y_lo) * MUL)), r))
     _paint(m, lines, dl)
     cov = m.astype(np.float32) / 255.0
     if not cov.any():
         return
-    # colour/alpha of the nearest point along the line (x for rows, y for columns)
-    if np.ptp(pts[:, 0]) >= np.ptp(pts[:, 1]):
-        idx = np.clip(np.arange(w), 0, len(pts) - 1)
-        col_map = np.broadcast_to(colour[idx][None], (sh, w, 3))
-        a_map = np.broadcast_to(alpha[idx][None], (sh, w))
+    # colour/alpha of the point at each pixel column (rows) or pixel row (columns)
+    if not cols:
+        idx = np.clip(np.searchsorted(pos, np.arange(x_lo, x_hi)), 0, len(pts) - 1)
+        col_map = np.broadcast_to(colour[idx][None], (sh, sw, 3))
+        a_map = np.broadcast_to(alpha[idx][None], (sh, sw))
     else:
-        ys = np.clip(np.arange(y_lo, y_hi), 0, len(pts) - 1)
-        col_map = np.broadcast_to(colour[ys][:, None], (sh, w, 3))
-        a_map = np.broadcast_to(alpha[ys][:, None], (sh, w))
+        ys = np.clip(np.searchsorted(pos, np.arange(y_lo, y_hi)), 0, len(pts) - 1)
+        col_map = np.broadcast_to(colour[ys][:, None], (sh, sw, 3))
+        a_map = np.broadcast_to(alpha[ys][:, None], (sh, sw))
     k = cov * a_map
-    P[y_lo:y_hi] = P[y_lo:y_hi] * (1.0 - k[..., None]) + col_map * k[..., None]
-    A[y_lo:y_hi] = A[y_lo:y_hi] * (1.0 - k) + k
+    win = (slice(y_lo, y_hi), slice(x_lo, x_hi))
+    P[win] = P[win] * (1.0 - k[..., None]) + col_map * k[..., None]
+    A[win] = A[win] * (1.0 - k) + k
 
 
 # ------------------------------------------------------------------ Topographic Contours

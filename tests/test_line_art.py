@@ -256,3 +256,60 @@ def test_line_art_presets_render(photo, preset):
     assert np.abs(out.astype(int) - photo.astype(int)).mean() > 5
     for fx in preset["stack"]:
         assert set(fx["params"]) <= {p.name for p in REGISTRY[fx["effect"]].params}
+
+
+# ------------------------------------------------------------------ 1.5.1: the first-draft relief look
+def test_scanline_relief_defaults_give_the_bold_spiky_look():
+    d = REGISTRY["scan_relief"].defaults()
+    assert d["thickness"] == pytest.approx(0.0022)            # bold lines, as in the first sample sheet
+    assert d["grain"] == pytest.approx(0.002) and d["detail"] == pytest.approx(0.45)
+    for eid in IDS[1:]:
+        assert "grain" not in {p.name for p in REGISTRY[eid].params}
+
+
+def test_spike_size_changes_the_lines(photo):
+    base = run(photo, "scan_relief", **PLAIN).image
+    coarse = run(photo, "scan_relief", grain=0.01, **PLAIN).image
+    assert not np.array_equal(base, coarse)
+    flat = run(photo, "scan_relief", detail=0.0, **PLAIN).image                 # no detail: spike size is moot
+    assert np.array_equal(flat, run(photo, "scan_relief", detail=0.0, grain=0.01, **PLAIN).image)
+
+
+def test_jagged_detail_has_the_same_corners_at_any_size():
+    """The spikes live on a grid tied to the image height and every line has a corner at every grid cell, so the
+    preview and the export draw the same spikes with the same tips."""
+    big = fixtures.photo_like(1600, 1200)
+    small = cv2.resize(big, (400, 300), interpolation=cv2.INTER_AREA)
+    p = REGISTRY["scan_relief"].coerce_params({"grain": 0.01, "detail": 1.0})
+    rb, rs = la._Relief.build(big, p, None), la._Relief.build(small, p, None)
+    assert rb.F.shape == rs.F.shape == (100, 133)
+    for rel in (0.3, 0.55, 0.8):
+        profiles = []
+        for R, (w, h) in ((rb, (1600, 1200)), (rs, (400, 300))):
+            X, u, hv = R.row(int(rel * h))
+            assert np.all(np.diff(X) > 0)
+            cx = (np.arange(133) + 0.5) * w / 133 - 0.5
+            cx = cx[(cx > 0) & (cx < w - 1)]
+            assert np.abs(X[None, :] - cx[:, None]).min(axis=1).max() < 0.06    # a corner at every cell
+            profiles.append(np.interp(cx, X, hv))
+        diff = np.abs(profiles[0] - profiles[1])
+        assert diff.mean() < 0.02 and diff.max() < 0.12, (rel, diff.mean(), diff.max())
+
+
+def test_line_tearing_moves_the_corners_with_the_picture(photo):
+    p = REGISTRY["scan_relief"].coerce_params({"grain": 0.01})
+    R = la._Relief.build(fixtures.photo_like(800, 600), p, None)
+    X0, u0, h0 = R.row(300)
+    X1, u1, h1 = R.row(300, 37.0)
+    np.testing.assert_allclose(np.interp(X0[100:600] + 37.0, X1, h1), h0[100:600], atol=0.02)
+
+
+def test_line_art_ai_presets_are_marked():
+    from glitchlab.engine.presets import BUILTIN_PRESETS, LINEART_AI_PRESETS, is_ai_preset
+
+    assert {p["name"] for p in LINEART_AI_PRESETS} == {"Depth Ridges", "Ghost Relief"}
+    for preset in LINEART_AI_PRESETS:
+        assert is_ai_preset(preset) and preset["models"] == ["depth"] and preset in BUILTIN_PRESETS
+        for fx in preset["stack"]:
+            assert fx["params"]["source"] == "depth"
+            assert set(fx["params"]) <= {p.name for p in REGISTRY[fx["effect"]].params}

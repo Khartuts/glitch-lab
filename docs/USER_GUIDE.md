@@ -231,7 +231,11 @@ The picture is redrawn from lines. Five effects share one set of controls:
   on black, each lifted by the brightness underneath, so faces rise out of the
   lines like a relief. *Hide lines behind* makes front lines cover the lines
   behind them (a 3D ridge plot). Horizontal, vertical or a wireframe grid;
-  *Line tearing* and *Signal jitter* add analogue faults.
+  *Line tearing* and *Signal jitter* add analogue faults. *Jagged detail* turns
+  fur, hair and eyes into spikes; **Spike size** (new in 1.5.1) sets how wide
+  the spikes are: small values give fine, hairy lines, large values coarse,
+  blocky ridges. Since 1.5.1 the default lines are bolder and spikier (the look
+  of the first sample sheet).
 * **Topographic Contours** — contour lines of brightness, like a map; every Nth
   line is a heavier index line, *Level offset* slides the lines along the slope
   and *Terrace fill* paints the bands between them with gradient colours.
@@ -261,8 +265,13 @@ controls:
 All sizes are fractions of the image height and the lines are traced on a
 fixed grid, so the preview shows the same lines as the export. Presets:
 **Ridge Portrait**, **Neon Ridgelines**, **Broken Signal**, **Wireframe
-Terrain**, **Topo Map**, **Banknote Portrait**, **Halftone Rings**, **Sonar
-Spiral**, **Ink Flow**, **Dashed Current** (examples: `docs/line_art.jpg`).
+Terrain**, **Photo Ridges**, **Acid Wireframe**, **Synth Tear**, **Vertical
+Static**, **Ice Overlay**, **Topo Map**, **Banknote Portrait**, **Halftone
+Rings**, **Sonar Spiral**, **Ink Flow**, **Dashed Current** (examples:
+`docs/line_art.jpg`). Two more, **Depth Ridges**
+and **Ghost Relief**, lift the lines by AI depth, so whole subjects rise as
+smooth silhouettes; they need the optional AI engine and the depth model
+(section 4d).
 
 ## 4d. Local AI effects (new in 1.3, category "AI Experimental")
 

@@ -23,7 +23,7 @@ Everything runs locally and offline. No accounts, no cloud.
 * Acid Flow: the image liquefies (contour flow, corrosive melt, vortex pools, Liquid Acid), with five presets.
 * Line Art: Scanline Relief (scan-line relief, Rutt-Etra style), Topographic Contours, Engraving,
   Radial Rings and Flow Lines, with thickness by brightness, dashes/dots, dropped and broken lines,
-  RGB split and ten presets.
+  RGB split and 17 presets.
 * Lyrics / glitch typography: editable text layers with eight styles (Thrashed, Industrial, Acid,
   Rust, Xerox, Cut-and-Paste, Transmission Failure, Ghost Carbon) — see docs/typography_styles.png.
 * Optional local AI (downloaded on request, runs offline): Semantic Faultlines (SAM 2), Depth Mutiny

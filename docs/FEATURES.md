@@ -1,4 +1,4 @@
-# Feature checklist — Glitch Lab 1.5.0
+# Feature checklist — Glitch Lab 1.5.1
 
 Legend
 
@@ -139,6 +139,9 @@ result hashes as on Linux, and the packaged AI self-test passed.
 | Shared glitches: dropped lines, broken lines, RGB split; photo / white / gradient / custom colours, glow, transparent background | ✅ | |
 | Preview matches export (fixed tracing grid, resolution-independent seeds and dash lengths) | ✅ | |
 | Ten Line Art presets | ✅ 👁 | |
+| 1.5.1: bolder, spikier Scanline Relief defaults; *Spike size* (detail on a grid tied to the image height, a line corner at every cell, so spikes match in preview and export) | ✅ 👁 | `test_jagged_detail_has_the_same_corners_at_any_size` |
+| 1.5.1: presets Photo Ridges, Acid Wireframe, Synth Tear, Vertical Static, Ice Overlay; AI depth presets Depth Ridges, Ghost Relief | ✅ 👁 | AI ones tested with the real depth model |
+| 1.5.1: wireframe grid columns drawn in their own narrow window (12 MP: 40 s → 4 s, identical pixels) | ✅ | |
 
 ### Added in 1.4
 

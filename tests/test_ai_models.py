@@ -149,3 +149,12 @@ def test_misremembering_resumes_finished_generations(scene, monkeypatch):
     out = run(scene, "recursive_misremembering", generations=3, **kw)
     assert len(calls) == 1  # generations 1 and 2 came from the cache
     assert (out != scene).any()
+
+
+def test_depth_scanline_presets_render(scene):
+    from glitchlab.engine.presets import LINEART_AI_PRESETS, apply_preset
+
+    need("depth")
+    for preset in LINEART_AI_PRESETS:
+        out = render_full(scene, apply_preset(Document.new(1), preset)).image
+        assert np.abs(out.astype(int) - scene.astype(int)).mean() > 5, preset["name"]

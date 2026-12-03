@@ -430,6 +430,24 @@ LINEART_PRESETS: list[dict] = [
      "stack": [_fx("flow_lines", 9710, follow="swirl", spacing=0.009, length=0.6, stroke="dashed", dash=0.014,
                    thick_by=0.6, glow=0.4)]},
 ]
+
+# Version 1.5.1: the looks of the first Scanline Relief sample sheet.
+LINEART_PRESETS.extend([
+    {"name": "Photo Ridges", "description": "Spiky scan-line relief in the photo's own colours on black: fur, "
+                                            "hair and eyes turn into jagged ridges.",
+     "stack": [_fx("scan_relief", 9711)]},
+    {"name": "Acid Wireframe", "description": "A wireframe grid lifted by the picture, coloured by height in acid "
+                                              "magenta and cyan.",
+     "stack": [_fx("scan_relief", 9712, direction="grid", spacing=0.02, occlusion=False, colour="height",
+                   gradient="acid")]},
+    {"name": "Synth Tear", "description": "Synthwave-coloured relief lines with torn and jittering scan lines.",
+     "stack": [_fx("scan_relief", 9713, colour="height", gradient="synth", tear=0.5, jitter=0.4)]},
+    {"name": "Vertical Static", "description": "White relief lines running top to bottom, pushed sideways by the "
+                                               "picture.",
+     "stack": [_fx("scan_relief", 9714, direction="vertical", spacing=0.01, colour="white")]},
+    {"name": "Ice Overlay", "description": "Icy relief lines drawn over a dimmed copy of the photo.",
+     "stack": [_fx("scan_relief", 9715, background="photo", bg_dim=0.7, colour="height", gradient="ice")]},
+])
 BUILTIN_PRESETS.extend(LINEART_PRESETS)
 
 # Version 1.3: presets built on the optional local-AI effects ("ai": True).  They
@@ -491,6 +509,18 @@ AI_PRESETS: list[dict] = [
                    combine="contour", memory="accumulated")]},
 ]
 BUILTIN_PRESETS.extend(AI_PRESETS)
+
+# Version 1.5.1: Scanline Relief lifted by AI depth (the Depth Anything weights).
+LINEART_AI_PRESETS: list[dict] = [
+    {"name": "Depth Ridges", "ai": True, "models": ["depth"],
+     "description": "Scan-line relief lifted by AI depth: whole subjects rise out of the lines as smooth "
+                    "silhouettes, in the photo's colours.",
+     "stack": [_fx("scan_relief", 9716, source="depth", height=0.08)]},
+    {"name": "Ghost Relief", "ai": True, "models": ["depth"],
+     "description": "Dense white lines lifted by AI depth with a soft glow, like a glowing 3D scan.",
+     "stack": [_fx("scan_relief", 9717, source="depth", height=0.09, spacing=0.009, colour="white", glow=0.5)]},
+]
+BUILTIN_PRESETS.extend(LINEART_AI_PRESETS)
 
 
 def is_ai_preset(preset: dict) -> bool:

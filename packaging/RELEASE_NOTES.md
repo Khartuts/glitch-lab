@@ -11,6 +11,15 @@ No Python or other software is needed. FFmpeg (used by Sonify and for decoding M
 **First start:** the program is not code-signed, so Windows SmartScreen may show
 "Windows protected your PC". Click **More info → Run anyway**.
 
+## What's new in 1.5.1 — the spiky Scanline Relief
+
+* **Scanline Relief** now draws bolder lines with sharp, spiky detail by default (the look of the first sample
+  sheet). New **Spike size** control: fine and hairy to coarse and blocky. The spikes have the same size and tips
+  in the preview and the export.
+* Seven new presets with the looks of that sheet: Photo Ridges, Acid Wireframe, Synth Tear, Vertical Static,
+  Ice Overlay, and with the optional AI depth model Depth Ridges and Ghost Relief.
+* The wireframe grid renders about 10x faster at full resolution (12 MP: 40 s → 4 s).
+
 ## What's new in 1.5 — Line Art
 
 * New category **Line Art**: the picture is redrawn from lines.
