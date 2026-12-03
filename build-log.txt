@@ -1,0 +1,1180 @@
+
+=== Python environment ===
+3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]
+Requirement already satisfied: pip in .\.venv-win\Lib\site-packages (26.2.2)
+Collecting pip
+  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+   ---------------------------------------- 2.0/2.0 MB 12.8 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.2.2
+    Uninstalling pip-26.2.2:
+      Successfully uninstalled pip-26.2.2
+Successfully installed pip-26.3
+Collecting PySide6==6.10.3 (from -r D:\a\glitch-lab\glitch-lab\requirements.txt (line 2))
+  Downloading pyside6-6.10.3-cp39-abi3-win_amd64.whl.metadata (5.5 kB)
+Collecting numpy==2.3.5 (from -r D:\a\glitch-lab\glitch-lab\requirements.txt (line 3))
+  Downloading numpy-2.3.5-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting pillow==12.3.0 (from -r D:\a\glitch-lab\glitch-lab\requirements.txt (line 4))
+  Downloading pillow-12.3.0-cp313-cp313-win_amd64.whl.metadata (9.3 kB)
+Collecting opencv-python-headless==4.13.0.92 (from -r D:\a\glitch-lab\glitch-lab\requirements.txt (line 5))
+  Downloading opencv_python_headless-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting pytest==8.4.2 (from -r requirements-dev.txt (line 3))
+  Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+Collecting pyinstaller==6.19.0 (from -r requirements-dev.txt (line 4))
+  Downloading pyinstaller-6.19.0-py3-none-win_amd64.whl.metadata (8.5 kB)
+Collecting shiboken6==6.10.3 (from PySide6==6.10.3->-r D:\a\glitch-lab\glitch-lab\requirements.txt (line 2))
+  Downloading shiboken6-6.10.3-cp39-abi3-win_amd64.whl.metadata (2.6 kB)
+Collecting PySide6_Essentials==6.10.3 (from PySide6==6.10.3->-r D:\a\glitch-lab\glitch-lab\requirements.txt (line 2))
+  Downloading pyside6_essentials-6.10.3-cp39-abi3-win_amd64.whl.metadata (3.9 kB)
+Collecting PySide6_Addons==6.10.3 (from PySide6==6.10.3->-r D:\a\glitch-lab\glitch-lab\requirements.txt (line 2))
+  Downloading pyside6_addons-6.10.3-cp39-abi3-win_amd64.whl.metadata (4.2 kB)
+Collecting colorama>=0.4 (from pytest==8.4.2->-r requirements-dev.txt (line 3))
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting iniconfig>=1 (from pytest==8.4.2->-r requirements-dev.txt (line 3))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=20 (from pytest==8.4.2->-r requirements-dev.txt (line 3))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.5 (from pytest==8.4.2->-r requirements-dev.txt (line 3))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.7.2 (from pytest==8.4.2->-r requirements-dev.txt (line 3))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting altgraph (from pyinstaller==6.19.0->-r requirements-dev.txt (line 4))
+  Downloading altgraph-0.17.5-py2.py3-none-any.whl.metadata (7.5 kB)
+Collecting pefile>=2022.5.30 (from pyinstaller==6.19.0->-r requirements-dev.txt (line 4))
+  Downloading pefile-2024.8.26-py3-none-any.whl.metadata (1.4 kB)
+Collecting pyinstaller-hooks-contrib>=2026.0 (from pyinstaller==6.19.0->-r requirements-dev.txt (line 4))
+  Downloading pyinstaller_hooks_contrib-2026.10-py3-none-any.whl.metadata (16 kB)
+Collecting pywin32-ctypes>=0.2.1 (from pyinstaller==6.19.0->-r requirements-dev.txt (line 4))
+  Downloading pywin32_ctypes-0.2.3-py3-none-any.whl.metadata (3.9 kB)
+Collecting setuptools>=42.0.0 (from pyinstaller==6.19.0->-r requirements-dev.txt (line 4))
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Downloading pyside6-6.10.3-cp39-abi3-win_amd64.whl (569 kB)
+   ---------------------------------------- 569.7/569.7 kB 10.3 MB/s  0:00:00
+Downloading numpy-2.3.5-cp313-cp313-win_amd64.whl (12.8 MB)
+   ---------------------------------------- 12.8/12.8 MB 95.2 MB/s  0:00:00
+Downloading pillow-12.3.0-cp313-cp313-win_amd64.whl (7.2 MB)
+   ---------------------------------------- 7.2/7.2 MB 95.6 MB/s  0:00:00
+Downloading opencv_python_headless-4.13.0.92-cp37-abi3-win_amd64.whl (40.1 MB)
+   ---------------------------------------- 40.1/40.1 MB 30.6 MB/s  0:00:01
+Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+Downloading pyinstaller-6.19.0-py3-none-win_amd64.whl (1.4 MB)
+   ---------------------------------------- 1.4/1.4 MB 43.5 MB/s  0:00:00
+Downloading pyside6_addons-6.10.3-cp39-abi3-win_amd64.whl (164.7 MB)
+   ---------------------------------------- 164.7/164.7 MB 32.4 MB/s  0:00:05
+Downloading pyside6_essentials-6.10.3-cp39-abi3-win_amd64.whl (74.6 MB)
+   ---------------------------------------- 74.6/74.6 MB 32.0 MB/s  0:00:02
+Downloading shiboken6-6.10.3-cp39-abi3-win_amd64.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 5.4 MB/s  0:00:00
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pefile-2024.8.26-py3-none-any.whl (74 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 26.3 MB/s  0:00:00
+Downloading pyinstaller_hooks_contrib-2026.10-py3-none-any.whl (463 kB)
+Downloading pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ---------------------------------------- 876.3/876.3 kB 24.2 MB/s  0:00:00
+Downloading altgraph-0.17.5-py2.py3-none-any.whl (21 kB)
+Installing collected packages: altgraph, shiboken6, setuptools, pywin32-ctypes, pygments, pluggy, pillow, pefile, packaging, numpy, iniconfig, colorama, pytest, PySide6_Essentials, pyinstaller-hooks-contrib, opencv-python-headless, PySide6_Addons, pyinstaller, PySide6
+
+Successfully installed PySide6-6.10.3 PySide6_Addons-6.10.3 PySide6_Essentials-6.10.3 altgraph-0.17.5 colorama-0.4.6 iniconfig-2.3.1 numpy-2.3.5 opencv-python-headless-4.13.0.92 packaging-26.4 pefile-2024.8.26 pillow-12.3.0 pluggy-1.7.0 pygments-2.21.0 pyinstaller-6.19.0 pyinstaller-hooks-contrib-2026.10 pytest-8.4.2 pywin32-ctypes-0.2.3 setuptools-84.2.1 shiboken6-6.10.3
+Obtaining file:///D:/a/glitch-lab/glitch-lab
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  C:\Users\runneradmin\AppData\Local\Temp\pip-build-env-dctt6yoj\overlay\Lib\site-packages\setuptools\config\_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated
+  !!
+  
+          ********************************************************************************
+          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+  
+          By 2027-Feb-18, you need to update your project and remove deprecated calls
+          or your builds will no longer be supported.
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    corresp(dist, value, root_dir)
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+  C:\Users\runneradmin\AppData\Local\Temp\pip-build-env-dctt6yoj\overlay\Lib\site-packages\setuptools\config\_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated
+  !!
+  
+          ********************************************************************************
+          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+  
+          By 2027-Feb-18, you need to update your project and remove deprecated calls
+          or your builds will no longer be supported.
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    corresp(dist, value, root_dir)
+Building wheels for collected packages: glitchlab
+  Building editable for glitchlab (pyproject.toml): started
+  Building editable for glitchlab (pyproject.toml): finished with status 'done'
+  C:\Users\runneradmin\AppData\Local\Temp\pip-build-env-dctt6yoj\overlay\Lib\site-packages\setuptools\config\_apply_pyprojecttoml.py:82: BuildBackendWarning: `project.license` as a TOML table is deprecated
+  !!
+  
+          ********************************************************************************
+          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+  
+          By 2027-Feb-18, you need to update your project and remove deprecated calls
+          or your builds will no longer be supported.
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    corresp(dist, value, root_dir)
+  Created wheel for glitchlab: filename=glitchlab-1.5.1-0.editable-py3-none-any.whl size=5970 sha256=d662097f0d5c365597ac26d007cb2f16faa0368ff37426724c8b1a2ada79b5de
+  Stored in directory: C:\Users\runneradmin\AppData\Local\Temp\pip-ephem-wheel-cache-b1hyfr2g\wheels\c6\c2\58\2e6eae10985ed0cc9858a8f73d79ec00e3dc6d6457675f9576
+Successfully built glitchlab
+Installing collected packages: glitchlab
+Successfully installed glitchlab-1.5.1
+
+=== FFmpeg ===
+Downloading https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-win64-lgpl-8.1.zip
+SHA-256 OK: bec0a5f0157e486c9046e97aef0327d642153c522617dcf89d1ea967f6c30ea6
+ffmpeg version n8.1.4-20261202 Copyright (c) 2000-2026 the FFmpeg developers
+ffmpeg.exe placed in D:\a\glitch-lab\glitch-lab\packaging\ffmpeg
+ffmpeg version n8.1.4-20261202 Copyright (c) 2000-2026 the FFmpeg developers
+built with gcc 16.2.0 (crosstool-NG 1.29.0.36_fbb6372)
+configuration: --prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-version3 --disable-debug --disable-w32threads --enable-pthreads --enable-iconv --enable-zlib --enable-libxml2 --enable-libvmaf --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-lcms2 --enable-vulkan --enable-libshaderc --enable-libdav1d --enable-libvorbis --enable-librav1e --enable-librsvg --disable-libxcb --disable-xlib --disable-libpulse --enable-gmp --enable-lzma --enable-liblcevc-dec --enable-opencl --enable-amf --enable-libaom --disable-avisynth --enable-chromaprint --disable-libdavs2 --disable-libdvdread --disable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --disable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribb24 --enable-libaribcaption --enable-libass --enable-libbluray --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --enable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --enable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --enable-libopenmpt --disable-librubberband --enable-schannel --enable-sdl2 --enable-libsnappy --enable-libsoxr --enable-libsrt --enable-libsvtav1 --enable-libtwolame --enable-libuavs3d --disable-libdrm --enable-vaapi --enable-vapoursynth --disable-libvidstab --enable-libvvenc --disable-whisper --disable-libx264 --disable-libx265 --disable-libxavs2 --disable-libxvid --enable-libzimg --disable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs=-lgomp --extra-ldflags=-pthread --extra-ldexeflags= --cc=x86_64-w64-mingw32-gcc --cxx=x86_64-w64-mingw32-g++ --ar=x86_64-w64-mingw32-gcc-ar --ranlib=x86_64-w64-mingw32-gcc-ranlib --nm=x86_64-w64-mingw32-gcc-nm --extra-version=20261202
+libavutil      60. 26.104 / 60. 26.104
+libavcodec     62. 28.104 / 62. 28.104
+libavformat    62. 12.104 / 62. 12.104
+libavdevice    62.  3.104 / 62.  3.104
+libavfilter    11. 14.104 / 11. 14.104
+libswscale      9.  5.104 /  9.  5.104
+libswresample   6.  3.104 /  6.  3.104
+
+Exiting with exit code 0
+
+=== Automated tests ===
+........................................................................ [  8%]
+........................................................................ [ 16%]
+........................................................................ [ 24%]
+........................................................................ [ 32%]
+........................................................................ [ 41%]
+........................................................................ [ 49%]
+.................................s...................................... [ 57%]
+........................................................................ [ 65%]
+..........................s.........s................................... [ 73%]
+........................s............................................... [ 82%]
+........................................................................ [ 90%]
+........................................................................ [ 98%]
+............                                                             [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_ai_models.py:14: could not import 'torch': No module named 'torch'
+SKIPPED [1] tests\test_io.py:237: POSIX permissions
+SKIPPED [1] tests\test_m2.py:293: shell script stub
+SKIPPED [1] tests\test_m2.py:455: shell script stub
+SKIPPED [1] tests\test_typography.py:52: STIX has this glyph
+872 passed, 5 skipped in 194.13s (0:03:14)
+
+=== Icon ===
+icon written to D:\a\glitch-lab\glitch-lab\src\glitchlab\resources
+
+=== PyInstaller ===
+181 INFO: PyInstaller: 6.19.0, contrib hooks: 2026.10
+182 INFO: Python: 3.13.17
+200 INFO: Platform: Windows-2025Server-10.0.26100-SP0
+200 INFO: Python environment: D:\a\glitch-lab\glitch-lab\.venv-win
+208 INFO: Removing temporary files and cleaning cache in C:\Users\runneradmin\AppData\Local\pyinstaller
+572 INFO: Module search paths (PYTHONPATH):
+['D:\\a\\glitch-lab\\glitch-lab',
+ 'C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\python313.zip',
+ 'C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\DLLs',
+ 'C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib',
+ 'C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64',
+ 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win',
+ 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages',
+ 'D:\\a\\glitch-lab\\glitch-lab\\src',
+ 'D:\\a\\glitch-lab\\glitch-lab\\packaging',
+ 'D:\\a\\glitch-lab\\glitch-lab\\src']
+833 INFO: Appending 'datas' from .spec
+834 INFO: checking Analysis
+834 INFO: Building Analysis because Analysis-00.toc is non existent
+834 INFO: Looking for Python shared library...
+834 INFO: Using Python shared library: C:\hostedtoolcache\windows\Python\3.13.17\x64\python313.dll
+834 INFO: Running Analysis Analysis-00.toc
+834 INFO: Target bytecode optimization level: 0
+834 INFO: Initializing module dependency graph...
+835 INFO: Initializing module graph hook caches...
+846 INFO: Analyzing modules for base_library.zip ...
+1662 INFO: Processing standard module hook 'hook-heapq.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+1787 INFO: Processing standard module hook 'hook-encodings.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+3552 INFO: Processing standard module hook 'hook-pickle.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+5007 INFO: Caching module dependency graph...
+5039 INFO: Analyzing D:\a\glitch-lab\glitch-lab\packaging\launch_gui.py
+5155 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+5353 INFO: Processing standard module hook 'hook-xml.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+5725 INFO: Processing standard module hook 'hook-sysconfig.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+5733 INFO: Processing standard module hook 'hook-_ctypes.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+5812 INFO: Processing standard module hook 'hook-numpy.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+6251 INFO: Processing standard module hook 'hook-difflib.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+7233 INFO: Processing standard module hook 'hook-platform.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+8463 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+8463 INFO: SetuptoolsInfo: initializing cached setuptools info...
+9508 INFO: Processing standard module hook 'hook-cv2.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+9881 INFO: Processing standard module hook 'hook-PIL.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+9979 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+10265 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+10425 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+11547 INFO: Processing standard module hook 'hook-PySide6.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+11680 INFO: Processing standard module hook 'hook-shiboken6.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+11844 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+14669 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+18503 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+39980 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+44684 INFO: Analyzing hidden import 'glitchlab.__main__'
+44685 INFO: Analyzing hidden import '_android_support'
+44691 INFO: Analyzing hidden import '_apple_support'
+44694 INFO: Analyzing hidden import '_dbm'
+44694 ERROR: Hidden import '_dbm' not found
+44694 INFO: Analyzing hidden import '_gdbm'
+44695 ERROR: Hidden import '_gdbm' not found
+44695 INFO: Analyzing hidden import '_interpchannels'
+44695 INFO: Analyzing hidden import '_interpqueues'
+44695 INFO: Analyzing hidden import '_interpreters'
+44695 INFO: Analyzing hidden import '_lsprof'
+44695 INFO: Analyzing hidden import '_markupbase'
+44709 INFO: Analyzing hidden import '_osx_support'
+44726 INFO: Processing standard module hook 'hook-_osx_support.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+44726 INFO: Analyzing hidden import '_pyio'
+44800 INFO: Analyzing hidden import '_pylong'
+44809 INFO: Analyzing hidden import '_pyrepl.base_eventqueue'
+44835 INFO: Analyzing hidden import '_pyrepl.commands'
+45050 INFO: Analyzing hidden import '_pyrepl.__main__'
+45051 INFO: Analyzing hidden import '_sqlite3'
+45051 INFO: Analyzing hidden import '_symtable'
+45051 INFO: Analyzing hidden import '_zoneinfo'
+45052 INFO: Analyzing hidden import 'asyncio.__main__'
+45063 INFO: Analyzing hidden import 'cProfile'
+45154 INFO: Analyzing hidden import 'cmath'
+45154 INFO: Analyzing hidden import 'compileall'
+45176 INFO: Analyzing hidden import 'configparser'
+45216 INFO: Analyzing hidden import 'dbm.dumb'
+45230 INFO: Analyzing hidden import 'dbm.gnu'
+45231 INFO: Analyzing hidden import 'dbm.sqlite3'
+45237 INFO: Processing standard module hook 'hook-sqlite3.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+45588 INFO: Analyzing hidden import 'email.mime.application'
+45596 INFO: Analyzing hidden import 'email.mime.audio'
+45599 INFO: Analyzing hidden import 'email.mime.image'
+45604 INFO: Analyzing hidden import 'email.mime.message'
+45606 INFO: Analyzing hidden import 'email.mime.multipart'
+45608 INFO: Analyzing hidden import 'email.mime.text'
+45610 INFO: Analyzing hidden import 'faulthandler'
+45610 INFO: Analyzing hidden import 'graphlib'
+45616 INFO: Analyzing hidden import 'html.parser'
+45637 INFO: Analyzing hidden import 'http.cookies'
+45654 INFO: Analyzing hidden import 'imaplib'
+45701 INFO: Analyzing hidden import 'importlib.simple'
+45705 INFO: Analyzing hidden import 'importlib.metadata.diagnose'
+45707 INFO: Analyzing hidden import 'json.tool'
+45710 INFO: Analyzing hidden import 'logging.config'
+45747 INFO: Analyzing hidden import 'mailbox'
+45836 INFO: Analyzing hidden import 'modulefinder'
+45859 INFO: Analyzing hidden import 'pickletools'
+45897 INFO: Analyzing hidden import 'plistlib'
+45925 INFO: Analyzing hidden import 'poplib'
+45936 INFO: Analyzing hidden import 'pyclbr'
+45948 INFO: Analyzing hidden import 'sched'
+45953 INFO: Analyzing hidden import 'shelve'
+45958 INFO: Processing standard module hook 'hook-shelve.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+45959 INFO: Analyzing hidden import 'sqlite3.dump'
+45963 INFO: Analyzing hidden import 'sqlite3.__main__'
+45971 INFO: Analyzing hidden import 'symtable'
+45985 INFO: Analyzing hidden import 'sysconfig.__main__'
+45993 INFO: Analyzing hidden import 'syslog'
+45993 ERROR: Hidden import 'syslog' not found
+45994 INFO: Analyzing hidden import 'tabnanny'
+46003 INFO: Analyzing hidden import 'timeit'
+46012 INFO: Analyzing hidden import 'tomllib._parser'
+46044 INFO: Analyzing hidden import 'trace'
+46066 INFO: Analyzing hidden import 'unittest.mock'
+46160 INFO: Analyzing hidden import 'unittest.__main__'
+46161 INFO: Analyzing hidden import 'urllib.robotparser'
+46178 INFO: Analyzing hidden import 'winsound'
+46178 INFO: Analyzing hidden import 'wsgiref.handlers'
+46201 INFO: Analyzing hidden import 'wsgiref.simple_server'
+46207 INFO: Analyzing hidden import 'wsgiref.types'
+46210 INFO: Analyzing hidden import 'wsgiref.validate'
+46221 INFO: Analyzing hidden import 'xml.dom.domreg'
+46226 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+46227 INFO: Analyzing hidden import 'xml.dom.expatbuilder'
+46404 INFO: Analyzing hidden import 'xmlrpc.server'
+46426 INFO: Analyzing hidden import 'zipapp'
+46433 INFO: Analyzing hidden import 'zipfile.__main__'
+46434 INFO: Analyzing hidden import 'zoneinfo._common'
+46436 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+46468 INFO: Processing module hooks (post-graph stage)...
+46498 WARNING: Hidden import "tzdata" not found!
+46764 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+46818 INFO: Performing binary vs. data reclassification (150 entries)
+46842 INFO: Looking for ctypes DLLs
+46876 INFO: Analyzing run-time hooks ...
+46880 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+46882 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+46885 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+46887 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+46889 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+46891 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+46909 INFO: Creating base_library.zip...
+46928 INFO: Looking for dynamic libraries
+47466 INFO: Extra DLL search directories (AddDllDirectory): ['D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\shiboken6', 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\numpy.libs', 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\cv2\\../../x64/vc17/bin']
+47467 INFO: Extra DLL search directories (PATH): ['D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\cv2\\../../x64/vc17/bin', 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PySide6']
+49158 INFO: Warnings written to D:\a\glitch-lab\glitch-lab\build\glitchlab\warn-glitchlab.txt
+49211 INFO: Graph cross-reference written to D:\a\glitch-lab\glitch-lab\build\glitchlab\xref-glitchlab.html
+49229 INFO: Module search paths (PYTHONPATH):
+['D:\\a\\glitch-lab\\glitch-lab',
+ 'C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\python313.zip',
+ 'C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\DLLs',
+ 'C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib',
+ 'C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64',
+ 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win',
+ 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages',
+ 'D:\\a\\glitch-lab\\glitch-lab\\src',
+ 'D:\\a\\glitch-lab\\glitch-lab\\packaging',
+ 'D:\\a\\glitch-lab\\glitch-lab\\src',
+ 'D:\\a\\glitch-lab\\glitch-lab\\packaging',
+ 'D:\\a\\glitch-lab\\glitch-lab\\src']
+49505 INFO: Appending 'datas' from .spec
+49507 INFO: checking Analysis
+49507 INFO: Building Analysis because Analysis-01.toc is non existent
+49507 INFO: Looking for Python shared library...
+49507 INFO: Using Python shared library: C:\hostedtoolcache\windows\Python\3.13.17\x64\python313.dll
+49507 INFO: Running Analysis Analysis-01.toc
+49507 INFO: Target bytecode optimization level: 0
+49507 INFO: Reusing cached module dependency graph...
+49528 INFO: Initializing module graph hook caches...
+49542 INFO: Analyzing D:\a\glitch-lab\glitch-lab\packaging\launch_cli.py
+49577 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+49736 INFO: Processing standard module hook 'hook-xml.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+49821 INFO: Processing standard module hook 'hook-pickle.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+49873 INFO: Processing standard module hook 'hook-heapq.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+50005 INFO: Processing standard module hook 'hook-sysconfig.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+50010 INFO: Processing standard module hook 'hook-_ctypes.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+50070 INFO: Processing standard module hook 'hook-numpy.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+50504 INFO: Processing standard module hook 'hook-difflib.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+51413 INFO: Processing standard module hook 'hook-platform.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+52518 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+53169 INFO: Processing standard module hook 'hook-cv2.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+53578 INFO: Processing standard module hook 'hook-PIL.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+53681 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+53984 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+54168 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+55297 INFO: Analyzing hidden import 'glitchlab.__main__'
+55307 INFO: Processing standard module hook 'hook-PySide6.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+55310 INFO: Processing standard module hook 'hook-shiboken6.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+55488 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+56447 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+57435 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+58708 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+59220 INFO: Analyzing hidden import '_android_support'
+59226 INFO: Analyzing hidden import '_apple_support'
+59228 INFO: Analyzing hidden import '_dbm'
+59229 ERROR: Hidden import '_dbm' not found
+59229 INFO: Analyzing hidden import '_gdbm'
+59229 ERROR: Hidden import '_gdbm' not found
+59229 INFO: Analyzing hidden import '_interpchannels'
+59229 INFO: Analyzing hidden import '_interpqueues'
+59229 INFO: Analyzing hidden import '_interpreters'
+59230 INFO: Analyzing hidden import '_lsprof'
+59230 INFO: Analyzing hidden import '_markupbase'
+59240 INFO: Analyzing hidden import '_osx_support'
+59253 INFO: Processing standard module hook 'hook-_osx_support.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+59254 INFO: Analyzing hidden import '_pyio'
+59320 INFO: Analyzing hidden import '_pylong'
+59329 INFO: Analyzing hidden import '_pyrepl.base_eventqueue'
+59344 INFO: Analyzing hidden import '_pyrepl.commands'
+59535 INFO: Analyzing hidden import '_pyrepl.__main__'
+59535 INFO: Analyzing hidden import '_sqlite3'
+59536 INFO: Analyzing hidden import '_symtable'
+59536 INFO: Analyzing hidden import '_zoneinfo'
+59536 INFO: Analyzing hidden import 'asyncio.__main__'
+59543 INFO: Analyzing hidden import 'cProfile'
+59628 INFO: Analyzing hidden import 'cmath'
+59628 INFO: Analyzing hidden import 'compileall'
+59650 INFO: Analyzing hidden import 'configparser'
+59688 INFO: Analyzing hidden import 'dbm.dumb'
+59702 INFO: Analyzing hidden import 'dbm.gnu'
+59702 INFO: Analyzing hidden import 'dbm.sqlite3'
+59708 INFO: Processing standard module hook 'hook-sqlite3.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+59920 INFO: Analyzing hidden import 'email.mime.application'
+59924 INFO: Analyzing hidden import 'email.mime.audio'
+59926 INFO: Analyzing hidden import 'email.mime.image'
+59929 INFO: Analyzing hidden import 'email.mime.message'
+59930 INFO: Analyzing hidden import 'email.mime.multipart'
+59931 INFO: Analyzing hidden import 'email.mime.text'
+59933 INFO: Analyzing hidden import 'faulthandler'
+59933 INFO: Analyzing hidden import 'graphlib'
+59938 INFO: Analyzing hidden import 'html.parser'
+59953 INFO: Analyzing hidden import 'http.cookies'
+59966 INFO: Analyzing hidden import 'imaplib'
+60008 INFO: Analyzing hidden import 'importlib.simple'
+60012 INFO: Analyzing hidden import 'importlib.metadata.diagnose'
+60013 INFO: Analyzing hidden import 'json.tool'
+60016 INFO: Analyzing hidden import 'logging.config'
+60048 INFO: Analyzing hidden import 'mailbox'
+60124 INFO: Analyzing hidden import 'modulefinder'
+60147 INFO: Analyzing hidden import 'pickletools'
+60178 INFO: Analyzing hidden import 'plistlib'
+60205 INFO: Analyzing hidden import 'poplib'
+60215 INFO: Analyzing hidden import 'pyclbr'
+60224 INFO: Analyzing hidden import 'sched'
+60228 INFO: Analyzing hidden import 'shelve'
+60233 INFO: Processing standard module hook 'hook-shelve.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+60234 INFO: Analyzing hidden import 'sqlite3.dump'
+60237 INFO: Analyzing hidden import 'sqlite3.__main__'
+60241 INFO: Analyzing hidden import 'symtable'
+60253 INFO: Analyzing hidden import 'sysconfig.__main__'
+60261 INFO: Analyzing hidden import 'syslog'
+60261 ERROR: Hidden import 'syslog' not found
+60261 INFO: Analyzing hidden import 'tabnanny'
+60270 INFO: Analyzing hidden import 'timeit'
+60277 INFO: Analyzing hidden import 'tomllib._parser'
+60303 INFO: Analyzing hidden import 'trace'
+60325 INFO: Analyzing hidden import 'unittest.mock'
+60407 INFO: Analyzing hidden import 'unittest.__main__'
+60408 INFO: Analyzing hidden import 'urllib.robotparser'
+60420 INFO: Analyzing hidden import 'winsound'
+60420 INFO: Analyzing hidden import 'wsgiref.handlers'
+60442 INFO: Analyzing hidden import 'wsgiref.simple_server'
+60447 INFO: Analyzing hidden import 'wsgiref.types'
+60450 INFO: Analyzing hidden import 'wsgiref.validate'
+60460 INFO: Analyzing hidden import 'xml.dom.domreg'
+60466 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+60466 INFO: Analyzing hidden import 'xml.dom.expatbuilder'
+60618 INFO: Analyzing hidden import 'xmlrpc.server'
+60641 INFO: Analyzing hidden import 'zipapp'
+60647 INFO: Analyzing hidden import 'zipfile.__main__'
+60648 INFO: Analyzing hidden import 'zoneinfo._common'
+60649 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+60679 INFO: Processing module hooks (post-graph stage)...
+60709 WARNING: Hidden import "tzdata" not found!
+60709 INFO: Processing standard module hook 'hook-encodings.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+61171 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+61220 INFO: Performing binary vs. data reclassification (150 entries)
+61242 INFO: Looking for ctypes DLLs
+61276 INFO: Analyzing run-time hooks ...
+61279 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+61282 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+61284 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+61286 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+61287 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks'
+61289 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+61302 INFO: Creating base_library.zip...
+61320 INFO: Looking for dynamic libraries
+61799 INFO: Extra DLL search directories (AddDllDirectory): ['D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\shiboken6', 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\numpy.libs', 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\cv2\\../../x64/vc17/bin']
+61799 INFO: Extra DLL search directories (PATH): ['D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\cv2\\../../x64/vc17/bin', 'D:\\a\\glitch-lab\\glitch-lab\\.venv-win\\Lib\\site-packages\\PySide6']
+63042 INFO: Warnings written to D:\a\glitch-lab\glitch-lab\build\glitchlab\warn-glitchlab.txt
+63095 INFO: Graph cross-reference written to D:\a\glitch-lab\glitch-lab\build\glitchlab\xref-glitchlab.html
+63120 INFO: checking PYZ
+63120 INFO: Building PYZ because PYZ-00.toc is non existent
+63120 INFO: Building PYZ (ZlibArchive) D:\a\glitch-lab\glitch-lab\build\glitchlab\PYZ-00.pyz
+63767 INFO: Building PYZ (ZlibArchive) D:\a\glitch-lab\glitch-lab\build\glitchlab\PYZ-00.pyz completed successfully.
+63783 INFO: checking PYZ
+63783 INFO: Building PYZ because PYZ-01.toc is non existent
+63783 INFO: Building PYZ (ZlibArchive) D:\a\glitch-lab\glitch-lab\build\glitchlab\PYZ-01.pyz
+64419 INFO: Building PYZ (ZlibArchive) D:\a\glitch-lab\glitch-lab\build\glitchlab\PYZ-01.pyz completed successfully.
+64436 INFO: checking PKG
+64436 INFO: Building PKG because PKG-00.toc is non existent
+64436 INFO: Building PKG (CArchive) GlitchLab.pkg
+64452 INFO: Building PKG (CArchive) GlitchLab.pkg completed successfully.
+64453 INFO: Bootloader D:\a\glitch-lab\glitch-lab\.venv-win\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+64453 INFO: checking EXE
+64453 INFO: Building EXE because EXE-00.toc is non existent
+64453 INFO: Building EXE from EXE-00.toc
+64453 INFO: Copying bootloader EXE to D:\a\glitch-lab\glitch-lab\build\glitchlab\GlitchLab.exe
+64455 INFO: Copying icon to EXE
+64457 INFO: Copying version information to EXE
+64460 INFO: Copying 0 resources to EXE
+64460 INFO: Embedding manifest in EXE
+64462 INFO: Appending PKG archive to EXE
+64465 INFO: Fixing EXE headers
+64522 INFO: Building EXE from EXE-00.toc completed successfully.
+64525 INFO: checking PKG
+64525 INFO: Building PKG because PKG-01.toc is non existent
+64525 INFO: Building PKG (CArchive) glitchlab-cli.pkg
+64540 INFO: Building PKG (CArchive) glitchlab-cli.pkg completed successfully.
+64540 INFO: Bootloader D:\a\glitch-lab\glitch-lab\.venv-win\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+64541 INFO: checking EXE
+64541 INFO: Building EXE because EXE-01.toc is non existent
+64541 INFO: Building EXE from EXE-01.toc
+64541 INFO: Copying bootloader EXE to D:\a\glitch-lab\glitch-lab\build\glitchlab\glitchlab-cli.exe
+64543 INFO: Copying icon to EXE
+64544 INFO: Copying version information to EXE
+64546 INFO: Copying 0 resources to EXE
+64546 INFO: Embedding manifest in EXE
+64548 INFO: Appending PKG archive to EXE
+64552 INFO: Fixing EXE headers
+64612 INFO: Building EXE from EXE-01.toc completed successfully.
+64617 INFO: checking COLLECT
+64617 INFO: Building COLLECT because COLLECT-00.toc is non existent
+64617 INFO: Building COLLECT COLLECT-00.toc
+65004 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+65010 INFO: Build complete! The results are available in: D:\a\glitch-lab\glitch-lab\dist
+
+=== Verify packaged application (independent of .venv-win) ===
+Glitch Lab 1.5.1
+{
+  "glitchlab": "1.5.1",
+  "python": "3.13.17",
+  "platform": "Windows-2025Server-10.0.26100-SP0",
+  "numpy": "2.3.5",
+  "pillow": "12.3.0",
+  "opencv": "4.13.0",
+  "ffmpeg": "ffmpeg version n8.1.4-20261202 Copyright (c) 2000-2026 the FFmpeg developers (bundled with Glitch Lab: D:\\a\\glitch-lab\\glitch-lab\\dist\\GlitchLab\\ffmpeg\\ffmpeg.exe)"
+}
+51 effects: acid_flow, audio_file_bend, audio_reverb, benday, bitplane, block_scramble, cellular, channel_shift, chromatic, clear_plastic, cmyk_drift, contour_tear, corporate_futurism, counterfactual_residue, cross_mod, dark_deco, data_injection, depth_mutiny, displace_map, engraving, error_trails, feature_contagion, feedback, flow_lines, hacker_terminal, halftone, hallucination_scars, hex_corrupt, jpeg_decay, kaleidoscope, latent_bending, luminous_gradient, mosaic_bleed, palette, perception_breakdown, pixel_sort, psychedelic_pop, reaction_diffusion, recursive_misremembering, reinterpret, ripple_rings, row_drift, scan_relief, scanline_tear, semantic_faultlines, slitscan, sonify, spectral, topo_contours, vhs_crt, voronoi_sort
+Self-test PASSED; report written to D:\a\glitch-lab\glitch-lab\dist\selftest-report.txt
+Glitch Lab 1.5.1 self-test — Windows-2025Server-10.0.26100-SP0 — Python 3.13.17
+Executable: D:\a\glitch-lab\glitch-lab\dist\GlitchLab\glitchlab-cli.exe  frozen=True
+  glitchlab: 1.5.1
+  python: 3.13.17
+  platform: Windows-2025Server-10.0.26100-SP0
+  numpy: 2.3.5
+  pillow: 12.3.0
+  opencv: 4.13.0
+  ffmpeg: ffmpeg version n8.1.4-20261202 Copyright (c) 2000-2026 the FFmpeg developers (bundled with Glitch Lab: D:\a\glitch-lab\glitch-lab\dist\GlitchLab\ffmpeg\ffmpeg.exe)
+
+PASS  image import/export  (0.07s) PNG/JPEG/WEBP
+PASS  effect acid_flow  (0.14s) e8dc07d9fbe7
+PASS  effect audio_file_bend  (0.02s) f1b883d83aa4
+PASS  effect audio_reverb  (0.57s) 1f000a554c75
+PASS  effect benday  (0.03s) e891c9328a7c
+PASS  effect bitplane  (0.00s) 04c5e68c0f63
+PASS  effect block_scramble  (0.00s) e8256928902f
+PASS  effect cellular  (0.06s) 6ee70f8536ea
+PASS  effect channel_shift  (0.00s) ddc063e845b9
+PASS  effect chromatic  (0.00s) 5489e683e328
+PASS  effect clear_plastic  (0.01s) 81504f5f3472
+PASS  effect cmyk_drift  (0.01s) 7fcedceb1cfb
+PASS  effect contour_tear  (0.01s) 9e240c1ca5c8
+PASS  effect corporate_futurism  (0.01s) aea6c580f52d
+AI    effect counterfactual_residue: optional local AI effect; engine or model weights not installed (run glitchlab-cli --ai-selftest after installing them)
+PASS  effect cross_mod  (0.00s) be73f4f3118d
+PASS  effect dark_deco  (0.01s) c95103d39382
+PASS  effect data_injection  (0.00s) 9f5c981b016a
+AI    effect depth_mutiny: optional local AI effect; engine or model weights not installed (run glitchlab-cli --ai-selftest after installing them)
+PASS  effect displace_map  (0.00s) c8678cbd71a2
+PASS  effect engraving  (2.22s) d9e00e42dfdd
+PASS  effect error_trails  (0.01s) 02e57054f15e
+AI    effect feature_contagion: optional local AI effect; engine or model weights not installed (run glitchlab-cli --ai-selftest after installing them)
+PASS  effect feedback  (0.01s) 9351ff7fa8da
+PASS  effect flow_lines  (0.98s) e80c33d9ce9b
+PASS  effect hacker_terminal  (0.01s) 4839367aa027
+PASS  effect halftone  (0.01s) 43dcde7f048b
+AI    effect hallucination_scars: optional local AI effect; engine or model weights not installed (run glitchlab-cli --ai-selftest after installing them)
+PASS  effect hex_corrupt  (0.00s) d9345ae88166
+PASS  effect jpeg_decay  (0.01s) 16ce04c2b8a5
+PASS  effect kaleidoscope  (0.00s) d2555df15e2b
+AI    effect latent_bending: optional local AI effect; engine or model weights not installed (run glitchlab-cli --ai-selftest after installing them)
+PASS  effect luminous_gradient  (0.01s) fa319d6f452f
+PASS  effect mosaic_bleed  (0.01s) 186b537dba78
+PASS  effect palette  (0.00s) 71e63733fade
+AI    effect perception_breakdown: optional local AI effect; engine or model weights not installed (run glitchlab-cli --ai-selftest after installing them)
+PASS  effect pixel_sort  (0.00s) 649cfc2c0748
+PASS  effect psychedelic_pop  (0.01s) c39a2b68dd0e
+PASS  effect reaction_diffusion  (1.28s) 57bfa1d33e54
+AI    effect recursive_misremembering: optional local AI effect; engine or model weights not installed (run glitchlab-cli --ai-selftest after installing them)
+PASS  effect reinterpret  (0.00s) 553733eb3d70
+PASS  effect ripple_rings  (0.67s) 2648aa09cf4d
+PASS  effect row_drift  (0.00s) e30cd7ff3242
+PASS  effect scan_relief  (0.06s) cab7a716718c
+PASS  effect scanline_tear  (0.00s) 5ee663316d2b
+AI    effect semantic_faultlines: optional local AI effect; engine or model weights not installed (run glitchlab-cli --ai-selftest after installing them)
+PASS  effect slitscan  (0.00s) 9644ccf478be
+PASS  effect sonify  (0.11s) 6b5e05d3507f
+PASS  effect spectral  (0.01s) 6671f41d97f2
+PASS  effect topo_contours  (0.25s) 9244f2e6dc92
+PASS  effect vhs_crt  (0.01s) 7b63e46f1ed7
+PASS  effect voronoi_sort  (0.01s) bae89bd0f993
+PASS  preset Broken Broadcast  (0.01s) 57ef0954ff21
+PASS  preset Acid Chromatic  (0.01s) 25a6b8c92c55
+PASS  preset Industrial Decay  (0.01s) 74f498424749
+PASS  preset Corrupted Memory  (0.00s) bfd7f7bbf14c
+PASS  preset Spectral Ghost  (0.01s) 49cb61028e40
+PASS  preset Scanner Failure  (0.00s) 721d6ab0b36e
+PASS  preset Digital Rust  (0.55s) 4bfd21bebed0
+PASS  preset Photocopier Meltdown  (0.03s) 48389c471802
+PASS  preset Pop Art Misprint  (0.01s) b55aa03df4d6
+PASS  preset Comic Moiré  (0.01s) c5a12192461c
+PASS  preset VHS Night  (0.01s) e9e089d3711f
+PASS  preset Stained Glass Meltdown  (0.01s) 4260b206f0d9
+PASS  preset Cathedral Ghosts  (0.05s) 501fe6381cd4
+PASS  preset Lyric Injection  (0.01s) a17c9adc06b0
+PASS  preset Tectonic Portrait  (0.01s) 547966c5177b
+PASS  preset Kaleidoscope Bloom  (0.00s) e03faae1dc90
+PASS  preset Acid Kaleidoscope  (0.01s) 3461f80d5387
+PASS  preset Psychedelic Pop Ad  (0.01s) d18c283e0577
+PASS  preset Candy Pop Ad  (0.00s) 89b57abdec1b
+PASS  preset Dark Deco  (0.01s) f721c903c993
+PASS  preset Emerald Deco Fan  (0.01s) edf5c8982e3d
+PASS  preset Luminous Poster  (0.01s) 9f7b8708c4de
+PASS  preset Dawn Gradient Poster  (0.01s) b980b6848359
+PASS  preset Y2K Clear Plastic  (0.01s) 909e18b7ef06
+PASS  preset Tangerine Jelly  (0.01s) 3bb68dcc7a76
+PASS  preset Moody Corporate Futurism  (0.01s) c71923fe9b31
+PASS  preset Hackers  (0.01s) cddfb28de6a3
+PASS  preset Mainframe ASCII  (0.01s) 1592a86fb92e
+PASS  preset Hex Dump Portrait  (0.01s) fd0b4fa8ed90
+PASS  preset Tape Snag  (0.00s) 0621c23714fa
+PASS  preset Sorted Sunset  (0.00s) 6c045a48a0b5
+PASS  preset Tile Riot  (0.00s) 70a977484865
+PASS  preset Liquid Acid  (0.06s) 689a20c38402
+PASS  preset Mercury Skin  (0.05s) 38f8f9c11e54
+PASS  preset Toxic Ink  (0.06s) a6fed24784eb
+PASS  preset Slow Dissolve  (0.06s) 0acca4b4375b
+PASS  preset Oil Spill  (0.04s) b32e82a35836
+PASS  preset Ridge Portrait  (0.02s) bb97de4a6451
+PASS  preset Neon Ridgelines  (0.03s) b672ebf9d0c4
+PASS  preset Broken Signal  (0.16s) 1c6134682311
+PASS  preset Wireframe Terrain  (0.04s) b418a3c65bbf
+PASS  preset Topo Map  (0.10s) 615c2b0ac2c8
+PASS  preset Banknote Portrait  (0.80s) 052d6cbe9f60
+PASS  preset Halftone Rings  (0.38s) fc3c0b967695
+PASS  preset Sonar Spiral  (0.32s) 0548fcac6d7d
+PASS  preset Ink Flow  (0.66s) b18cc58a7ba4
+PASS  preset Dashed Current  (0.59s) d071106112f2
+PASS  preset Photo Ridges  (0.02s) cab7a716718c
+PASS  preset Acid Wireframe  (0.04s) edec3e51f113
+PASS  preset Synth Tear  (0.03s) d3460cf9d11b
+PASS  preset Vertical Static  (0.03s) e148b4d14c3b
+PASS  preset Ice Overlay  (0.03s) 319cff3e59ca
+AI    preset Faultline Portrait: optional local AI preset; engine or model weights not installed
+AI    preset Shattered Silhouette: optional local AI preset; engine or model weights not installed
+AI    preset Depth Riot: optional local AI preset; engine or model weights not installed
+AI    preset Accordion Street: optional local AI preset; engine or model weights not installed
+AI    preset Contagion Bloom: optional local AI preset; engine or model weights not installed
+AI    preset Dissimilar Invasion: optional local AI preset; engine or model weights not installed
+AI    preset Perception Static: optional local AI preset; engine or model weights not installed
+AI    preset Latent Rot: optional local AI preset; engine or model weights not installed
+AI    preset Copper Scars: optional local AI preset; engine or model weights not installed
+AI    preset Chrome Scanline Wounds: optional local AI preset; engine or model weights not installed
+AI    preset Ceramic vs Metal: optional local AI preset; engine or model weights not installed
+AI    preset Fading Memory: optional local AI preset; engine or model weights not installed
+AI    preset Depth Ridges: optional local AI preset; engine or model weights not installed
+AI    preset Ghost Relief: optional local AI preset; engine or model weights not installed
+PASS  project save/load reproduces render  (0.02s) 
+PASS  typography (fonts, Unicode, all styles)  (0.38s) 16 bundled fonts, 163 fonts in total, styles df737a d4b0ec feb1be 7edb56 7f0d7a 6f2893 4f023d 8f4036 e85eb4
+
+FFmpeg: OK — ffmpeg version n8.1.4-20261202 Copyright (c) 2000-2026 the FFmpeg developers (bundled with Glitch Lab: D:\a\glitch-lab\glitch-lab\dist\GlitchLab\ffmpeg\ffmpeg.exe)
+
+RESULT: PASSED
+2026-12-03 08:01:43,341 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,342 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,344 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,345 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,346 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,349 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,350 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,351 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,352 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,353 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,356 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,357 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,358 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,359 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,360 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,368 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,374 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,379 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,385 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,394 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,397 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,398 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,399 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,400 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,401 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,404 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,405 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,406 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,407 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,408 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,411 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,412 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,413 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,414 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,415 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,418 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,419 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,420 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,421 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:01:43,422 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,465 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,466 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,467 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,469 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,470 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,473 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,474 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,475 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,476 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,477 WARNING glitchlab.engine.pipeline: Effect Semantic Faultlines failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,480 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,481 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,482 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,483 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,484 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,487 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,488 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,489 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,490 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,491 WARNING glitchlab.engine.pipeline: Effect Depth Mutiny failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,494 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,495 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,496 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,497 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,498 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,502 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,503 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,504 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,505 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,506 WARNING glitchlab.engine.pipeline: Effect Feature Contagion failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,509 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,510 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,511 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,512 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,513 WARNING glitchlab.engine.pipeline: Effect Perception Breakdown failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,516 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,518 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,519 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,520 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,521 WARNING glitchlab.engine.pipeline: Effect Latent Circuit Bending failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,529 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,536 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,542 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,548 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,558 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,564 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,568 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,571 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,575 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,582 WARNING glitchlab.engine.pipeline: Effect Hallucination Scars failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,586 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,587 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,588 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,589 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,590 WARNING glitchlab.engine.pipeline: Effect Counterfactual Residue failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,593 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,594 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,595 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,596 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,597 WARNING glitchlab.engine.pipeline: Effect Recursive Misremembering failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,601 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,602 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,603 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,604 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,605 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,609 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,610 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,611 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,612 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+2026-12-03 08:02:18,614 WARNING glitchlab.engine.pipeline: Effect Scanline Relief failed: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer). 
+Contact sheet written to D:\a\glitch-lab\glitch-lab\dist\contact_sheet.png (117 effects, 22 not ok)
+  SKIPPED: Counterfactual Residue: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Depth Mutiny: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Feature Contagion: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Hallucination Scars: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Latent Circuit Bending: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Perception Breakdown: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Recursive Misremembering: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Semantic Faultlines: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Faultline Portrait: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Shattered Silhouette: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Depth Riot: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Accordion Street: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Contagion Bloom: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Dissimilar Invasion: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Perception Static: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Latent Rot: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Copper Scars: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Chrome Scanline Wounds: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Ceramic vs Metal: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Fading Memory: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Depth Ridges: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+  SKIPPED: Preset: Ghost Relief: The AI engine is not installed. Use AI � Install AI engine� (about 165 MB, downloaded once; everything then runs offline on this computer).
+Packaged app verified: dist\selftest-report.txt, dist\contact_sheet.png, dist\smoke.png
+
+=== Archive ===
+Portable package: D:\a\glitch-lab\glitch-lab\dist\GlitchLab-1.5.1-win64.zip
+
+=== Installer (Inno Setup 6) ===
+Inno Setup 6 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 6.7.1
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Program Files (x86)\Inno Setup 6\ISPPBuiltins.iss
+Parsing [Setup] section, line 6
+Parsing [Setup] section, line 7
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Reading file (LicenseFile)
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 35
+Parsing [Icons] section, line 29
+Parsing [Icons] section, line 30
+Parsing [Icons] section, line 31
+Parsing [Icons] section, line 32
+Parsing [Registry] section, line 38
+Parsing [Registry] section, line 39
+Parsing [Registry] section, line 40
+Parsing [Registry] section, line 41
+Parsing [Run] section, line 44
+Parsing [Files] section, line 26
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\glitchlab-cli.exe
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\GlitchLab.exe
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\LICENSE
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\README.md
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\THIRD_PARTY_NOTICES.md
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\docs\FEATURES.md
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\docs\FFMPEG.md
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\docs\TECHNICAL.md
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\docs\USER_GUIDE.md
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\ffmpeg\ffmpeg.exe
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\ffmpeg\FFMPEG_LICENSE.txt
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\ffmpeg\FFMPEG_SOURCE.txt
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-console-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-datetime-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-debug-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-errorhandling-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-fibers-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-fibers-l1-1-1.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-file-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-file-l1-2-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-file-l2-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-handle-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-heap-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-interlocked-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-kernel32-legacy-l1-1-1.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-libraryloader-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-localization-l1-2-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-memory-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-namedpipe-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-processenvironment-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-processthreads-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-processthreads-l1-1-1.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-profile-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-rtlsupport-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-string-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-synch-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-synch-l1-2-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-sysinfo-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-sysinfo-l1-2-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-timezone-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-core-util-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-conio-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-convert-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-environment-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-filesystem-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-heap-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-locale-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-math-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-private-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-process-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-runtime-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-stdio-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-string-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-time-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\api-ms-win-crt-utility-l1-1-0.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\base_library.zip
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\libcrypto-3-x64.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\libcrypto-3.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\libffi-8.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\libssl-3-x64.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\libssl-3.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\pyexpat.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\python3.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\python313.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\select.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\sqlite3.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\ucrtbase.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\unicodedata.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\VCRUNTIME140.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\VCRUNTIME140_1.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\winsound.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_asyncio.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_bz2.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_ctypes.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_decimal.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_elementtree.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_hashlib.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_lzma.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_multiprocessing.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_overlapped.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_queue.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_socket.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_sqlite3.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_ssl.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_uuid.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_wmi.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\_zoneinfo.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\config-3.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\config.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\cv2.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\load_config_py3.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\opencv_videoio_ffmpeg4130_64.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\version.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\__init__.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\data\__init__.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\gapi\__init__.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\mat_wrapper\__init__.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\misc\version.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\misc\__init__.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\typing\__init__.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\cv2\utils\__init__.py
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\ai\model_files.json
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\ai\runtime_win_amd64.json
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\glitchlab.ico
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\glitchlab.png
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSans-Bold.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSans-BoldOblique.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSans-Oblique.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSans.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSansMono-Bold.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSansMono-BoldOblique.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSansMono-Oblique.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSansMono.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSerif-Bold.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSerif-BoldItalic.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSerif-Italic.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\DejaVuSerif.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\LICENSE_DEJAVU
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\LICENSE_STIX
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\STIXGeneral.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\STIXGeneralBol.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\STIXGeneralBolIta.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\glitchlab\resources\fonts\STIXGeneralItalic.ttf
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\fft\_pocketfft_umath.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\linalg\_umath_linalg.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\bit_generator.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\mtrand.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\_bounded_integers.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\_common.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\_generator.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\_mt19937.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\_pcg64.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\_philox.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\random\_sfc64.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\_core\_multiarray_tests.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy\_core\_multiarray_umath.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy-2.3.5.dist-info\DELVEWHEEL
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy-2.3.5.dist-info\entry_points.txt
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy-2.3.5.dist-info\INSTALLER
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy-2.3.5.dist-info\LICENSE.txt
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy-2.3.5.dist-info\METADATA
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy-2.3.5.dist-info\RECORD
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy-2.3.5.dist-info\REQUESTED
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy-2.3.5.dist-info\WHEEL
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy.libs\libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\numpy.libs\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PIL\_avif.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PIL\_imaging.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PIL\_imagingcms.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PIL\_imagingft.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PIL\_imagingmath.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PIL\_imagingtk.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PIL\_webp.cp313-win_amd64.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\MSVCP140.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\MSVCP140_1.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\MSVCP140_2.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\opengl32sw.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\pyside6.abi3.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6Core.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6Gui.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6Network.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6OpenGL.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6Pdf.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6Qml.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6QmlMeta.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6QmlModels.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6QmlWorkerScript.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6Quick.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6Svg.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6VirtualKeyboard.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\Qt6Widgets.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\QtCore.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\QtGui.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\QtNetwork.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\QtWidgets.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\VCRUNTIME140.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\VCRUNTIME140_1.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\generic\qtuiotouchplugin.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\iconengines\qsvgicon.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qgif.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qicns.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qico.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qjpeg.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qpdf.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qsvg.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qtga.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qtiff.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qwbmp.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\imageformats\qwebp.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\networkinformation\qnetworklistmanager.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\platforminputcontexts\qtvirtualkeyboardplugin.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\platforms\qdirect2d.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\platforms\qminimal.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\platforms\qoffscreen.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\platforms\qwindows.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\styles\qmodernwindowsstyle.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\tls\qcertonlybackend.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\tls\qopensslbackend.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\plugins\tls\qschannelbackend.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_ar.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_bg.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_ca.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_cs.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_da.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_de.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_en.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_es.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_fa.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_fi.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_fr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_gd.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_he.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_hr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_hu.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_it.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_ja.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_ka.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_ko.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_lg.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_lv.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_nl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_nn.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_pl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_pt_BR.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_ru.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_sk.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_sv.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_tr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_uk.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_zh_CN.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qtbase_zh_TW.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_ar.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_bg.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_ca.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_cs.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_da.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_de.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_en.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_es.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_fa.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_fi.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_fr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_gd.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_gl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_he.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_ar.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_bg.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_ca.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_cs.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_da.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_de.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_en.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_es.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_fr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_gl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_hr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_hu.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_it.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_ja.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_ka.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_ko.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_nl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_nn.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_pl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_pt_BR.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_ru.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_sk.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_sl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_sv.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_tr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_uk.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_zh_CN.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_help_zh_TW.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_hr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_hu.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_it.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_ja.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_ka.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_ko.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_lg.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_lt.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_lv.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_nl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_nn.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_pl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_pt_BR.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_pt_PT.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_ru.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_sk.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_sl.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_sv.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_tr.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_uk.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_zh_CN.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\PySide6\translations\qt_zh_TW.qm
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\shiboken6\MSVCP140.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\shiboken6\Shiboken.pyd
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\shiboken6\shiboken6.abi3.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\shiboken6\VCRUNTIME140.dll
+   Compressing: D:\a\glitch-lab\glitch-lab\packaging\..\dist\GlitchLab\_internal\shiboken6\VCRUNTIME140_1.dll
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (101.313 sec). Resulting Setup program filename is:
+D:\a\glitch-lab\glitch-lab\dist\GlitchLab-1.5.1-setup-win64.exe
+Installer: dist\GlitchLab-1.5.1-setup-win64.exe

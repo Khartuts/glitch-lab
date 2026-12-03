@@ -1,0 +1,105 @@
+Installing the AI engine�
+       0.0 / 163.8 MB  annotated-doc 0.0.7
+      21.9 / 163.8 MB  sympy 1.14.0
+     163.8 / 163.8 MB  zipp 4.1.2
+     163.8 / 163.8 MB  zipp 4.1.2
+     163.8 / 163.8 MB  Unpacking annotated-doc (1/46)
+     163.8 / 163.8 MB  Unpacking annotated-types (2/46)
+     163.8 / 163.8 MB  Unpacking anyio (3/46)
+     163.8 / 163.8 MB  Unpacking certifi (4/46)
+     163.8 / 163.8 MB  Unpacking charset-normalizer (5/46)
+     163.8 / 163.8 MB  Unpacking click (6/46)
+     163.8 / 163.8 MB  Unpacking colorama (7/46)
+     163.8 / 163.8 MB  Unpacking diffusers (8/46)
+     163.8 / 163.8 MB  Unpacking filelock (9/46)
+     163.8 / 163.8 MB  Unpacking fsspec (10/46)
+     163.8 / 163.8 MB  Unpacking h11 (11/46)
+     163.8 / 163.8 MB  Unpacking hf-xet (12/46)
+     163.8 / 163.8 MB  Unpacking httpcore2 (13/46)
+     163.8 / 163.8 MB  Unpacking httpx2 (14/46)
+     163.8 / 163.8 MB  Unpacking huggingface-hub (15/46)
+     163.8 / 163.8 MB  Unpacking idna (16/46)
+     163.8 / 163.8 MB  Unpacking importlib-metadata (17/46)
+     163.8 / 163.8 MB  Unpacking jinja2 (18/46)
+     163.8 / 163.8 MB  Unpacking lazy-importer (19/46)
+     163.8 / 163.8 MB  Unpacking markdown-it-py (20/46)
+     163.8 / 163.8 MB  Unpacking markupsafe (21/46)
+     163.8 / 163.8 MB  Unpacking mdurl (22/46)
+     163.8 / 163.8 MB  Unpacking mpmath (23/46)
+     163.8 / 163.8 MB  Unpacking networkx (24/46)
+     163.8 / 163.8 MB  Unpacking packaging (25/46)
+     163.8 / 163.8 MB  Unpacking pydantic (26/46)
+     163.8 / 163.8 MB  Unpacking pydantic-core (27/46)
+     163.8 / 163.8 MB  Unpacking pygments (28/46)
+     163.8 / 163.8 MB  Unpacking pyyaml (29/46)
+     163.8 / 163.8 MB  Unpacking regex (30/46)
+     163.8 / 163.8 MB  Unpacking requests (31/46)
+     163.8 / 163.8 MB  Unpacking rich (32/46)
+     163.8 / 163.8 MB  Unpacking safetensors (33/46)
+     163.8 / 163.8 MB  Unpacking setuptools (34/46)
+     163.8 / 163.8 MB  Unpacking shellingham (35/46)
+     163.8 / 163.8 MB  Unpacking sympy (36/46)
+     163.8 / 163.8 MB  Unpacking tokenizers (37/46)
+     163.8 / 163.8 MB  Unpacking torch (38/46)
+     163.8 / 163.8 MB  Unpacking tqdm (39/46)
+     163.8 / 163.8 MB  Unpacking transformers (40/46)
+     163.8 / 163.8 MB  Unpacking truststore (41/46)
+     163.8 / 163.8 MB  Unpacking typer (42/46)
+     163.8 / 163.8 MB  Unpacking typing-extensions (43/46)
+     163.8 / 163.8 MB  Unpacking typing-inspection (44/46)
+     163.8 / 163.8 MB  Unpacking urllib3 (45/46)
+     163.8 / 163.8 MB  Unpacking zipp (46/46)
+AI engine installed: Installed: torch 2.15.0, transformers 5.24.0, diffusers 0.43.0, safetensors 0.8.0
+       0.0 / 4717.3 MB  SAM 2.1 Hiera Tiny: config.json
+     243.3 / 4717.3 MB  Depth Anything V2 Small: preprocessor_config.json
+     327.4 / 4717.3 MB  Stable Diffusion VAE (ft-MSE): config.json
+     647.6 / 4717.3 MB  Stable Diffusion 1.5: text_encoder/model.fp16.safetensors
+     915.8 / 4717.3 MB  Stable Diffusion 1.5: unet/diffusion_pytorch_model.fp16.safetensors
+    1585.8 / 4717.3 MB  Stable Diffusion 1.5: unet/diffusion_pytorch_model.fp16.safetensors
+    2224.8 / 4717.3 MB  Stable Diffusion 1.5: unet/diffusion_pytorch_model.fp16.safetensors
+    2522.3 / 4717.3 MB  Stable Diffusion 1.5: unet/diffusion_pytorch_model.fp16.safetensors
+    2681.9 / 4717.3 MB  Stable Diffusion 1.5 Inpainting: scheduler/scheduler_config.json
+    3165.2 / 4717.3 MB  Stable Diffusion 1.5 Inpainting: unet/diffusion_pytorch_model.fp16.safetensors
+    3783.2 / 4717.3 MB  Stable Diffusion 1.5 Inpainting: unet/diffusion_pytorch_model.fp16.safetensors
+    4456.2 / 4717.3 MB  Stable Diffusion 1.5 Inpainting: unet/diffusion_pytorch_model.fp16.safetensors
+    4557.7 / 4717.3 MB  Stable Diffusion 1.5 Inpainting: unet/diffusion_pytorch_model.fp16.safetensors
+    4717.3 / 4717.3 MB  Stable Diffusion 1.5 Inpainting: vae/diffusion_pytorch_model.fp16.safetensors
+Downloaded: sam2, depth, dinov2, vae, sd15, sd15_inpaint
+AI engine: Installed: torch 2.15.0, transformers 5.24.0, diffusers 0.43.0, safetensors 0.8.0
+  sam2          SAM 2.1 Hiera Tiny                   149 MB  Apache-2.0             installed
+  depth         Depth Anything V2 Small               95 MB  Apache-2.0             installed
+  dinov2        DINOv2 Small                          84 MB  Apache-2.0             installed
+  vae           Stable Diffusion VAE (ft-MSE)        319 MB  MIT                    installed
+  sd15          Stable Diffusion 1.5                 2.0 GB  CreativeML OpenRAIL-M  installed
+  sd15_inpaint  Stable Diffusion 1.5 Inpainting      2.0 GB  CreativeML OpenRAIL-M  installed
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading pipeline components...:  20%|##        | 1/5 [00:00<00:01,  3.73it/s]
+Loading pipeline components...:  60%|######    | 3/5 [00:00<00:00,  7.33it/s]
+Loading pipeline components...:  80%|########  | 4/5 [00:01<00:00,  2.16it/s]
+Loading pipeline components...: 100%|##########| 5/5 [00:01<00:00,  3.14it/s]
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading pipeline components...:  20%|##        | 1/5 [00:00<00:00,  4.70it/s]
+Loading pipeline components...:  60%|######    | 3/5 [00:00<00:00,  8.45it/s]
+Loading pipeline components...:  80%|########  | 4/5 [00:01<00:00,  2.58it/s]
+Loading pipeline components...: 100%|##########| 5/5 [00:01<00:00,  3.69it/s]
+Glitch Lab 1.5.1 AI self-test � Windows-2025Server-10.0.26100-SP0
+AI engine: Installed: torch 2.15.0, transformers 5.24.0, diffusers 0.43.0, safetensors 0.8.0
+PyTorch 2.15.0+cpu, device cpu, threads 2
+  model sam2: installed (facebook/sam2.1-hiera-tiny @ de431c4043)
+  model depth: installed (depth-anything/Depth-Anything-V2-Small-hf @ 5426e4f0f3)
+  model dinov2: installed (facebook/dinov2-small @ ed25f3a31f)
+  model vae: installed (stabilityai/sd-vae-ft-mse @ 31f26fdeee)
+  model sd15: installed (stable-diffusion-v1-5/stable-diffusion-v1-5 @ 451f4fe161)
+  model sd15_inpaint: installed (stable-diffusion-v1-5/stable-diffusion-inpainting @ 8a4288a760)
+PASS  semantic_faultlines  (9.2s, cached re-render 0.09s) b9ac7f0d4610
+PASS  depth_mutiny  (0.6s, cached re-render 0.02s) ae86bad069aa
+PASS  feature_contagion  (0.9s, cached re-render 0.01s) 8302448aab31
+PASS  perception_breakdown  (1.9s, cached re-render 0.02s) 1cd23179e39a
+PASS  latent_bending  (7.8s, cached re-render 0.01s) a3811274edcb
+PASS  hallucination_scars  (21.2s, cached re-render 0.02s) eb807e4b0ca2
+PASS  counterfactual_residue  (21.6s, cached re-render 0.02s) 53c86786a1c5
+PASS  recursive_misremembering  (19.6s, cached re-render 0.01s) bff6a467213a
+RESULT: PASSED
+AI self-test exit code: 0

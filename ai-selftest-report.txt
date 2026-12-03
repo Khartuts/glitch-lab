@@ -1,0 +1,18 @@
+Glitch Lab 1.5.1 AI self-test — Windows-2025Server-10.0.26100-SP0
+AI engine: Installed: torch 2.15.0, transformers 5.24.0, diffusers 0.43.0, safetensors 0.8.0
+PyTorch 2.15.0+cpu, device cpu, threads 2
+  model sam2: installed (facebook/sam2.1-hiera-tiny @ de431c4043)
+  model depth: installed (depth-anything/Depth-Anything-V2-Small-hf @ 5426e4f0f3)
+  model dinov2: installed (facebook/dinov2-small @ ed25f3a31f)
+  model vae: installed (stabilityai/sd-vae-ft-mse @ 31f26fdeee)
+  model sd15: installed (stable-diffusion-v1-5/stable-diffusion-v1-5 @ 451f4fe161)
+  model sd15_inpaint: installed (stable-diffusion-v1-5/stable-diffusion-inpainting @ 8a4288a760)
+PASS  semantic_faultlines  (9.2s, cached re-render 0.09s) b9ac7f0d4610
+PASS  depth_mutiny  (0.6s, cached re-render 0.02s) ae86bad069aa
+PASS  feature_contagion  (0.9s, cached re-render 0.01s) 8302448aab31
+PASS  perception_breakdown  (1.9s, cached re-render 0.02s) 1cd23179e39a
+PASS  latent_bending  (7.8s, cached re-render 0.01s) a3811274edcb
+PASS  hallucination_scars  (21.2s, cached re-render 0.02s) eb807e4b0ca2
+PASS  counterfactual_residue  (21.6s, cached re-render 0.02s) 53c86786a1c5
+PASS  recursive_misremembering  (19.6s, cached re-render 0.01s) bff6a467213a
+RESULT: PASSED
